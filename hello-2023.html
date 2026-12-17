@@ -1,0 +1,735 @@
+<!DOCTYPE html><html lang="zh" data-overlayscrollbars-initialize><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="generator" content="Astro v7.4.13"><title>[I Am I 年度简报] – 2022</title><meta name="title" content="[I Am I 年度简报] – 2022"><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="sitemap" href="/sitemap.xml"><link rel="alternate" type="application/atom+xml" title="Hi, I Am I" href="https://5ime.cn/atom.xml"><link rel="preload" href="/fonts/atkinson-regular.woff" as="font" type="font/woff" crossorigin><link rel="preload" href="/fonts/atkinson-bold.woff" as="font" type="font/woff" crossorigin><link rel="canonical" href="https://5ime.cn/hello-2023.html"><meta property="og:type" content="website"><meta property="og:url" content="https://5ime.cn/hello-2023.html"><meta property="og:title" content="[I Am I 年度简报] – 2022"><meta property="og:description" content><meta property="twitter:card" content="summary_large_image"><meta property="twitter:url" content="https://5ime.cn/hello-2023.html"><meta property="twitter:title" content="[I Am I 年度简报] – 2022"><meta property="twitter:description" content><!-- 首屏前锁定：暗色主题 + 页面 loading，避免正文闪出 --><script>
+	(function () {
+		const root = document.documentElement;
+		const theme = localStorage.getItem('theme');
+		const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+		if (theme === 'dark' || (!theme && systemPrefersDark)) {
+			root.classList.add('dark');
+		} else {
+			root.classList.remove('dark');
+		}
+
+		root.setAttribute('data-page-loading', '');
+	})();
+</script><style>
+	html[data-page-loading] {
+		overflow: hidden;
+	}
+	html[data-page-loading] body > :not(#page-transition-loader) {
+		visibility: hidden !important;
+	}
+</style><script type="module" src="/_astro/BaseHead.astro_astro_type_script_index_0_lang.UnVUyzTG.js"></script><link rel="stylesheet" href="/_astro/waline.eECZdTsY.css"><link rel="stylesheet" href="/_astro/PageTransitionLoader.Ck9MuL-x.css"><link rel="stylesheet" href="/_astro/_slug_.BGFLGFl2.css"><style>mark[data-astro-cid-etsyzymg]{background-color:#fef08a;border-radius:2px;padding:0 2px}.dark[data-astro-cid-etsyzymg] mark[data-astro-cid-etsyzymg]{background-color:#713f1280}.line-clamp-1[data-astro-cid-etsyzymg]{-webkit-line-clamp:1;-webkit-box-orient:vertical;display:-webkit-box;overflow:hidden}
+</style><script type="module" src="/_astro/page.D5kqAwMB.js"></script></head><body class="bg-white dark:bg-gray-900" data-overlayscrollbars-initialize><style>
+	#page-transition-loader {
+		position: fixed;
+		inset: 0;
+		z-index: 9999;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		margin: 0;
+		font-size: 30px;
+		color: #1a1a1a;
+		/* 必须不透明，否则后面正文会透出来 */
+		background: #ffffff;
+		opacity: 1;
+		transition: none;
+		pointer-events: auto;
+	}
+
+	.dark #page-transition-loader {
+		color: #f3f4f6;
+		background: #111827;
+	}
+
+	#page-transition-loader[data-hidden] {
+		opacity: 0;
+		pointer-events: none;
+		visibility: hidden;
+		transition:
+			opacity var(--fade-sec) ease,
+			visibility 0s linear var(--fade-sec);
+	}
+
+	#page-transition-loader .loading-text {
+		text-align: center;
+		letter-spacing: 0.12em;
+	}
+
+	#page-transition-loader .loading-text span {
+		display: inline-block;
+		margin: 0 0.06em;
+		font-weight: 500;
+		animation: loading02 0.55s infinite alternate;
+		animation-delay: calc(var(--i) * 0.07s);
+	}
+
+	@keyframes loading02 {
+		0% { filter: blur(0); opacity: 1; }
+		100% { filter: blur(2px); opacity: 0.3; }
+	}
+
+	@media (max-width: 640px) {
+		#page-transition-loader { font-size: 24px; }
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		#page-transition-loader .loading-text span { animation: none; }
+	}
+</style><div id="page-transition-loader" role="status" aria-busy="true" aria-label="内容正在载入" data-min-ms="420" data-max-ms="1800" style="--fade-sec:280ms"><div class="loading-text" aria-hidden="true"><span style="--i:0">内</span><span style="--i:1">容</span><span style="--i:2">正</span><span style="--i:3">在</span><span style="--i:4">载</span><span style="--i:5">入</span></div></div><script>
+	(() => {
+		const el = document.getElementById('page-transition-loader');
+		if (!el) return;
+
+		const root = document.documentElement;
+		const minMs = Number(el.dataset.minMs) || 420;
+		const maxMs = Number(el.dataset.maxMs) || 1800;
+		const fadeMs = Number.parseFloat(getComputedStyle(el).getPropertyValue('--fade-sec')) || 280;
+		let t0 = performance.now();
+		let hidden = false;
+		let timer = 0;
+
+		const pauseReveals = () => {
+			document.querySelectorAll('.page-reveal, .page-reveal-item, .hero-reveal-item, .scale-in').forEach((node) => {
+				node.style.animationPlayState = 'paused';
+			});
+		};
+
+		const resumeReveals = () => {
+			document.querySelectorAll('.page-reveal, .page-reveal-item, .hero-reveal-item, .scale-in').forEach((node) => {
+				// 重新触发入场，避免 loading 期间动画已播完
+				node.style.animation = 'none';
+				void node.offsetWidth;
+				node.style.animation = '';
+				node.style.animationPlayState = '';
+			});
+		};
+
+		const hide = () => {
+			if (hidden) return;
+			hidden = true;
+			el.dataset.hidden = '';
+			el.setAttribute('aria-busy', 'false');
+			root.removeAttribute('data-page-loading');
+			resumeReveals();
+			clearTimeout(timer);
+			timer = setTimeout(() => {
+				el.setAttribute('hidden', '');
+			}, fadeMs + 40);
+		};
+
+		const show = () => {
+			hidden = false;
+			t0 = performance.now();
+			el.removeAttribute('hidden');
+			delete el.dataset.hidden;
+			el.setAttribute('aria-busy', 'true');
+			root.setAttribute('data-page-loading', '');
+			pauseReveals();
+			clearTimeout(timer);
+			// 跳转取消时自动收起，避免遮罩挂死
+			timer = setTimeout(() => {
+				if (!document.hidden) hide();
+			}, maxMs);
+		};
+
+		const arm = () => {
+			clearTimeout(timer);
+			timer = setTimeout(hide, Math.max(0, minMs - (performance.now() - t0)));
+		};
+
+		// data-page-loading 已在 BaseHead 首屏脚本里设置
+		pauseReveals();
+
+		document.addEventListener('click', (e) => {
+			if (e.defaultPrevented || e.button !== 0) return;
+			if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+			const a = e.target.closest?.('a[href]');
+			if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+			let url;
+			try {
+				url = new URL(a.href, location.href);
+			} catch {
+				return;
+			}
+			if (url.origin !== location.origin) return;
+			if (url.pathname === location.pathname && url.search === location.search && url.hash) return;
+			show();
+		}, { capture: true });
+
+		if (document.readyState === 'loading') {
+			document.addEventListener('DOMContentLoaded', arm, { once: true });
+		} else {
+			arm();
+		}
+		setTimeout(hide, maxMs);
+		// bfcache 恢复：直接收起；普通 pageshow 不要再 show，否则会在 hide 后闪一下
+		addEventListener('pageshow', (e) => {
+			if (e.persisted) hide();
+			else if (!hidden) arm();
+		});
+		addEventListener('pagehide', show);
+	})();
+</script><header id="header" class="relative md:fixed md:top-4 md:left-0 md:right-0 z-[50] w-full md:pointer-events-none select-none" data-astro-cid-nen7h5rs><!-- PC端工具按钮（位置固定） --><div class="hidden md:flex fixed right-6 top-6 items-center gap-3 z-[70] pointer-events-auto" data-astro-cid-nen7h5rs><button id="search-btn-pc" type="button" class="search-trigger inline-flex h-11 w-11 items-center justify-center rounded-full p-0 transition-all duration-300 ease-out soft-hover soft-press hover:bg-black/5 dark:hover:bg-white/10" aria-label="打开搜索" aria-haspopup="dialog" aria-controls="search-modal" aria-expanded="false"><svg class="block size-5 shrink-0 text-gray-600 dark:text-gray-300 transition-transform duration-300 ease-out" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0z"></path></svg></button><script type="module">function n(){const e=window.openSearchModal;typeof e=="function"&&e()}function t(){document.documentElement.dataset.searchTriggerReady!=="true"&&(document.documentElement.dataset.searchTriggerReady="true",document.addEventListener("click",e=>{e.target?.closest(".search-trigger")&&(e.preventDefault(),n())}))}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",t,{once:!0}):t();</script><button class="theme-toggle inline-flex h-11 w-11 items-center justify-center rounded-full bg-transparent border-none cursor-pointer p-0 transition-colors duration-300 ease-out soft-hover soft-press hover:bg-black/5 dark:hover:bg-white/10" aria-label="切换暗色模式" title="切换暗色模式" data-button="true" data-role="toggle" data-astro-cid-l6lhmie6><span class="icon-stack relative flex size-5 items-center justify-center" data-astro-cid-l6lhmie6><svg class="sun-icon absolute size-5 shrink-0 text-gray-600 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-l6lhmie6><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 1 1 -8 0 4 4 0 1 1 8 0z" data-astro-cid-l6lhmie6></path></svg><svg class="moon-icon absolute size-5 shrink-0 text-gray-600 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-l6lhmie6><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 0 1 8.646 3.646 9.003 9.003 0 0 0 12 21a9.003 9.003 0 0 0 8.354-5.646z" data-astro-cid-l6lhmie6></path></svg></span></button><script>
+(function() {
+	function getSystemTheme() {
+		return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+	}
+
+	function getCurrentTheme() {
+		const saved = localStorage.getItem('theme');
+		return (!saved || saved === 'auto') ? getSystemTheme() : saved;
+	}
+
+	function applyTheme(theme) {
+		// 禁用过渡以防止闪烁
+		const disableTransitions = () => {
+			const css = document.createElement('style');
+			css.setAttribute('type', 'text/css');
+			css.appendChild(document.createTextNode(`* {
+				-webkit-transition: none !important;
+				-moz-transition: none !important;
+				-o-transition: none !important;
+				-ms-transition: none !important;
+				transition: none !important;
+			}`));
+			document.head.appendChild(css);
+			return () => {
+				// 强制重绘
+				window.getComputedStyle(css).opacity;
+				document.head.removeChild(css);
+			};
+		};
+
+		const restore = disableTransitions();
+		document.documentElement.classList.toggle('dark', theme === 'dark');
+		document.documentElement.setAttribute('data-theme', theme);
+		document.querySelectorAll('.theme-toggle').forEach((btn) => {
+			btn.setAttribute('data-theme', theme);
+		});
+		restore();
+	}
+
+	function popToggles() {
+		document.querySelectorAll('.theme-toggle').forEach((btn) => {
+			btn.classList.remove('animate-pop');
+			void btn.offsetWidth;
+			btn.classList.add('animate-pop');
+		});
+	}
+
+	function setRevealOrigin(btn) {
+		const rect = btn.getBoundingClientRect();
+		const x = rect.left + rect.width / 2;
+		const y = rect.top + rect.height / 2;
+		const maxRadius = Math.hypot(
+			Math.max(x, window.innerWidth - x),
+			Math.max(y, window.innerHeight - y)
+		);
+
+		const root = document.documentElement;
+		root.style.setProperty('--theme-reveal-x', `${x}px`);
+		root.style.setProperty('--theme-reveal-y', `${y}px`);
+		root.style.setProperty('--theme-reveal-r', `${maxRadius}px`);
+	}
+
+	function clearRevealOrigin() {
+		const root = document.documentElement;
+		root.style.removeProperty('--theme-reveal-x');
+		root.style.removeProperty('--theme-reveal-y');
+		root.style.removeProperty('--theme-reveal-r');
+		delete root.dataset.themeReveal;
+	}
+
+	async function toggleTheme(event) {
+		const isDark = document.documentElement.classList.contains('dark');
+		const newTheme = isDark ? 'light' : 'dark';
+		localStorage.setItem('theme', newTheme);
+
+		const btn = event.currentTarget;
+		const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+		const canReveal = typeof document.startViewTransition === 'function' && !reducedMotion;
+
+		if (!canReveal) {
+			applyTheme(newTheme);
+			popToggles();
+			return;
+		}
+
+		setRevealOrigin(btn);
+		// light → dark：外扩；dark → light：内收
+		document.documentElement.dataset.themeReveal = newTheme === 'dark' ? 'expand' : 'contract';
+
+		const transition = document.startViewTransition(() => {
+			applyTheme(newTheme);
+		});
+
+		popToggles();
+
+		try {
+			await transition.finished;
+		} catch {
+			// 过渡被跳过/中断时忽略
+		} finally {
+			clearRevealOrigin();
+		}
+	}
+
+	function init() {
+		applyTheme(getCurrentTheme());
+		document.querySelectorAll('.theme-toggle').forEach(btn => {
+			if (!btn.dataset.ready) {
+				btn.addEventListener('click', toggleTheme);
+				btn.dataset.ready = 'true';
+			}
+		});
+	}
+
+	init();
+
+	window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
+		const saved = localStorage.getItem('theme');
+		if (!saved || saved === 'auto') applyTheme(e.matches ? 'dark' : 'light');
+	});
+})();
+</script></div><!-- 主导航胶囊 --><nav id="nav" class="mx-auto flex md:grid md:grid-cols-1 justify-center
+    items-center w-full max-w-[1200px]
+    px-3 py-2 md:py-2.5 md:px-5
+    bg-white/90 dark:bg-gray-900/90
+    md:bg-white/80 md:dark:bg-gray-900/80
+    md:border-transparent
+    rounded-none md:rounded-full
+    transition-colors duration-300 z-[60] md:pointer-events-auto pointer-events-auto select-none" data-astro-cid-nen7h5rs><!-- 汉堡按钮 --><button id="menu-btn" class="md:hidden flex flex-col space-y-1.5 p-2 soft-press select-none" aria-label="菜单" aria-expanded="false" aria-controls="menu" data-astro-cid-nen7h5rs><span class="w-6 h-0.5 bg-current" data-astro-cid-nen7h5rs></span><span class="w-6 h-0.5 bg-current" data-astro-cid-nen7h5rs></span><span class="w-6 h-0.5 bg-current" data-astro-cid-nen7h5rs></span></button><!-- PC导航（胶囊内仅显示这个） --><div class="hidden md:flex justify-center space-x-2 select-none" data-astro-cid-nen7h5rs><a href="/" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft">Home</a><a href="/archive" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft">Blog</a><a href="/links" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft">Links</a><a href="/guestbook" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft">Comment</a><a href="/about" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft">About</a></div><!-- 移动端右侧：搜索 + 主题 --><div class="flex md:hidden ml-auto items-center gap-1 select-none" data-astro-cid-nen7h5rs><button id="search-btn" type="button" class="search-trigger inline-flex h-11 w-11 items-center justify-center rounded-full p-0 transition-all duration-300 ease-out soft-hover soft-press hover:bg-black/5 dark:hover:bg-white/10" aria-label="打开搜索" aria-haspopup="dialog" aria-controls="search-modal" aria-expanded="false"><svg class="block size-5 shrink-0 text-gray-600 dark:text-gray-300 transition-transform duration-300 ease-out" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0z"></path></svg></button><button class="theme-toggle inline-flex h-11 w-11 items-center justify-center rounded-full bg-transparent border-none cursor-pointer p-0 transition-colors duration-300 ease-out soft-hover soft-press hover:bg-black/5 dark:hover:bg-white/10" aria-label="切换暗色模式" title="切换暗色模式" data-button="true" data-role="toggle" data-astro-cid-l6lhmie6><span class="icon-stack relative flex size-5 items-center justify-center" data-astro-cid-l6lhmie6><svg class="sun-icon absolute size-5 shrink-0 text-gray-600 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-l6lhmie6><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 1 1 -8 0 4 4 0 1 1 8 0z" data-astro-cid-l6lhmie6></path></svg><svg class="moon-icon absolute size-5 shrink-0 text-gray-600 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-l6lhmie6><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 0 1 8.646 3.646 9.003 9.003 0 0 0 12 21a9.003 9.003 0 0 0 8.354-5.646z" data-astro-cid-l6lhmie6></path></svg></span></button><script>
+(function() {
+	function getSystemTheme() {
+		return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+	}
+
+	function getCurrentTheme() {
+		const saved = localStorage.getItem('theme');
+		return (!saved || saved === 'auto') ? getSystemTheme() : saved;
+	}
+
+	function applyTheme(theme) {
+		// 禁用过渡以防止闪烁
+		const disableTransitions = () => {
+			const css = document.createElement('style');
+			css.setAttribute('type', 'text/css');
+			css.appendChild(document.createTextNode(`* {
+				-webkit-transition: none !important;
+				-moz-transition: none !important;
+				-o-transition: none !important;
+				-ms-transition: none !important;
+				transition: none !important;
+			}`));
+			document.head.appendChild(css);
+			return () => {
+				// 强制重绘
+				window.getComputedStyle(css).opacity;
+				document.head.removeChild(css);
+			};
+		};
+
+		const restore = disableTransitions();
+		document.documentElement.classList.toggle('dark', theme === 'dark');
+		document.documentElement.setAttribute('data-theme', theme);
+		document.querySelectorAll('.theme-toggle').forEach((btn) => {
+			btn.setAttribute('data-theme', theme);
+		});
+		restore();
+	}
+
+	function popToggles() {
+		document.querySelectorAll('.theme-toggle').forEach((btn) => {
+			btn.classList.remove('animate-pop');
+			void btn.offsetWidth;
+			btn.classList.add('animate-pop');
+		});
+	}
+
+	function setRevealOrigin(btn) {
+		const rect = btn.getBoundingClientRect();
+		const x = rect.left + rect.width / 2;
+		const y = rect.top + rect.height / 2;
+		const maxRadius = Math.hypot(
+			Math.max(x, window.innerWidth - x),
+			Math.max(y, window.innerHeight - y)
+		);
+
+		const root = document.documentElement;
+		root.style.setProperty('--theme-reveal-x', `${x}px`);
+		root.style.setProperty('--theme-reveal-y', `${y}px`);
+		root.style.setProperty('--theme-reveal-r', `${maxRadius}px`);
+	}
+
+	function clearRevealOrigin() {
+		const root = document.documentElement;
+		root.style.removeProperty('--theme-reveal-x');
+		root.style.removeProperty('--theme-reveal-y');
+		root.style.removeProperty('--theme-reveal-r');
+		delete root.dataset.themeReveal;
+	}
+
+	async function toggleTheme(event) {
+		const isDark = document.documentElement.classList.contains('dark');
+		const newTheme = isDark ? 'light' : 'dark';
+		localStorage.setItem('theme', newTheme);
+
+		const btn = event.currentTarget;
+		const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+		const canReveal = typeof document.startViewTransition === 'function' && !reducedMotion;
+
+		if (!canReveal) {
+			applyTheme(newTheme);
+			popToggles();
+			return;
+		}
+
+		setRevealOrigin(btn);
+		// light → dark：外扩；dark → light：内收
+		document.documentElement.dataset.themeReveal = newTheme === 'dark' ? 'expand' : 'contract';
+
+		const transition = document.startViewTransition(() => {
+			applyTheme(newTheme);
+		});
+
+		popToggles();
+
+		try {
+			await transition.finished;
+		} catch {
+			// 过渡被跳过/中断时忽略
+		} finally {
+			clearRevealOrigin();
+		}
+	}
+
+	function init() {
+		applyTheme(getCurrentTheme());
+		document.querySelectorAll('.theme-toggle').forEach(btn => {
+			if (!btn.dataset.ready) {
+				btn.addEventListener('click', toggleTheme);
+				btn.dataset.ready = 'true';
+			}
+		});
+	}
+
+	init();
+
+	window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
+		const saved = localStorage.getItem('theme');
+		if (!saved || saved === 'auto') applyTheme(e.matches ? 'dark' : 'light');
+	});
+})();
+</script></div></nav><!-- 移动端菜单 --><div id="menu" class="md:hidden absolute top-full left-0 right-0
+    bg-white dark:bg-gray-900
+    border-b border-slate-200/80 dark:border-slate-700/50
+    hidden origin-top" data-astro-cid-nen7h5rs><div class="flex flex-col p-2" data-astro-cid-nen7h5rs><a href="/" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft mobile-link w-full px-6 py-4 rounded-xl hover:bg-black/5 dark:hover:bg-white/5 soft-hover select-none">Home</a><a href="/archive" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft mobile-link w-full px-6 py-4 rounded-xl hover:bg-black/5 dark:hover:bg-white/5 soft-hover select-none">Blog</a><a href="/links" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft mobile-link w-full px-6 py-4 rounded-xl hover:bg-black/5 dark:hover:bg-white/5 soft-hover select-none">Links</a><a href="/guestbook" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft mobile-link w-full px-6 py-4 rounded-xl hover:bg-black/5 dark:hover:bg-white/5 soft-hover select-none">Comment</a><a href="/about" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft mobile-link w-full px-6 py-4 rounded-xl hover:bg-black/5 dark:hover:bg-white/5 soft-hover select-none">About</a></div></div></header><script type="module">function s(){const t=document.getElementById("menu-btn"),n=document.getElementById("menu"),l=document.getElementById("header"),d=e=>{!t||!n||(t.classList.toggle("open",e),t.setAttribute("aria-expanded",e?"true":"false"),n.classList.toggle("hidden",!e))};t&&n&&(t.onclick=e=>{e.stopPropagation(),d(n.classList.contains("hidden"))},document.addEventListener("click",()=>d(!1)),n.addEventListener("click",e=>{e.stopPropagation()}),document.querySelectorAll(".mobile-link").forEach(e=>{e.addEventListener("click",()=>d(!1))}));let o=!1;window.addEventListener("scroll",()=>{const e=window.scrollY>60;e!==o&&(l?.toggleAttribute("data-scrolled",e),o=e)},{passive:!0})}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",s,{once:!0}):s();</script><!-- 搜索模态框 --><div id="search-modal" data-time-zone="Asia/Shanghai" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 dark:bg-black/70" role="dialog" aria-modal="true" aria-labelledby="search-modal-title" data-astro-cid-etsyzymg><div class="relative w-full max-w-2xl mx-4 bg-white dark:bg-gray-800 rounded-xl border border-black/10 dark:border-white/10" id="search-modal-content" data-astro-cid-etsyzymg><h2 id="search-modal-title" class="sr-only" data-astro-cid-etsyzymg>站内搜索</h2><!-- 搜索框 --><div class="p-4 border-b border-gray-200 dark:border-gray-700" data-astro-cid-etsyzymg><div class="relative" data-astro-cid-etsyzymg><input type="text" id="search-modal-input" placeholder="输入关键词搜索文章..." class="w-full px-4 py-3 pl-10 pr-10 text-base bg-gray-100 dark:bg-gray-700 rounded-xl border border-transparent
+            placeholder:text-gray-400 dark:placeholder:text-gray-500
+            focus:ring-2 focus:ring-accent/30 focus:border-accent/50 focus:bg-white dark:focus:bg-gray-600
+            focus:outline-none
+            text-gray-900 dark:text-white" autocomplete="off" data-astro-cid-etsyzymg><div class="absolute left-3 top-1/2 -translate-y-1/2" data-astro-cid-etsyzymg><svg class="w-5 h-5 text-gray-400 dark:text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-astro-cid-etsyzymg><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 1 1 -14 0 7 7 0 0 1 14 0z" data-astro-cid-etsyzymg></path></svg></div><button id="search-modal-close" class="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-gray-400 dark:text-gray-500 hover:text-gray-600 dark:hover:text-gray-300 transition-colors" aria-label="关闭搜索" data-astro-cid-etsyzymg><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-astro-cid-etsyzymg><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" data-astro-cid-etsyzymg></path></svg></button></div></div><!-- 搜索结果容器 --><div class="max-h-[60vh] overflow-y-auto" data-lenis-prevent data-astro-cid-etsyzymg><!-- 搜索结果 --><div id="search-modal-results" class="p-4 space-y-3" data-astro-cid-etsyzymg><!-- 结果将在这里动态插入 --></div><!-- 空状态 --><div id="search-modal-empty" class="hidden p-12 text-center" data-astro-cid-etsyzymg><div class="mb-4" data-astro-cid-etsyzymg><svg class="w-12 h-12 text-gray-300 dark:text-gray-600 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-astro-cid-etsyzymg><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 1 1 -14 0 7 7 0 0 1 14 0z" data-astro-cid-etsyzymg></path></svg></div><h3 class="text-base font-medium text-gray-900 dark:text-gray-100 mb-2" data-astro-cid-etsyzymg>未找到相关文章</h3><p class="text-sm text-gray-500 dark:text-gray-400" data-astro-cid-etsyzymg>试试其他关键词</p></div><!-- 加载状态 --><div id="search-modal-loading" class="hidden p-12 text-center" data-astro-cid-etsyzymg><div class="inline-block animate-spin h-6 w-6 border-2 border-gray-400 dark:border-gray-500 border-t-transparent rounded-full" data-astro-cid-etsyzymg></div></div></div><!-- 快捷键提示 --><div class="px-4 py-2 border-t border-gray-200 dark:border-gray-700 text-xs text-gray-500 dark:text-gray-400 flex items-center justify-between" data-astro-cid-etsyzymg><span data-astro-cid-etsyzymg>按 <kbd class="px-1.5 py-0.5 bg-gray-100 dark:bg-gray-700 rounded text-xs" data-astro-cid-etsyzymg>Esc</kbd> 关闭</span><span data-astro-cid-etsyzymg>按 <kbd class="px-1.5 py-0.5 bg-gray-100 dark:bg-gray-700 rounded text-xs" data-astro-cid-etsyzymg>↑</kbd><kbd class="px-1.5 py-0.5 bg-gray-100 dark:bg-gray-700 rounded text-xs ml-1" data-astro-cid-etsyzymg>↓</kbd> 导航</span></div></div></div><script type="module" src="/_astro/SearchModal.astro_astro_type_script_index_0_lang.B04_Quh1.js"></script><main class="min-h-screen" role="main" aria-label="文章内容"><nav class="toc" aria-label="文章目录" data-lenis-prevent data-toc-variant="desktop" data-astro-cid-36aw5xt5><div class="toc-desktop" data-astro-cid-36aw5xt5><div class="toc-list" data-astro-cid-36aw5xt5><a href="#站点" class="toc-link toc-item is-h2" aria-label="站点" data-slug="站点" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>站点</span></a><a href="#代码" class="toc-link toc-item is-h2" aria-label="代码" data-slug="代码" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>代码</span></a><a href="#我" class="toc-link toc-item is-h2" aria-label="我" data-slug="我" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>我</span></a><a href="#学业" class="toc-link toc-item is-h2" aria-label="学业" data-slug="学业" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>学业</span></a><a href="#展望" class="toc-link toc-item is-h2" aria-label="展望" data-slug="展望" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>展望</span></a><a href="#写在后面" class="toc-link toc-item is-h2" aria-label="写在后面" data-slug="写在后面" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>写在后面</span></a></div></div></nav><script>
+  function initTableOfContents() {
+    if (window.__tocInitialized) return;
+    window.__tocInitialized = true;
+
+    const links = document.querySelectorAll('.toc-link');
+    if (!links.length) return;
+
+    const headings = Array.from(links)
+      .map((link) => {
+        const slug = link.getAttribute('data-slug');
+        return slug ? document.getElementById(slug) : null;
+      })
+      .filter((element, index, arr) => element !== null && arr.indexOf(element) === index);
+
+    function scrollToElement(targetId) {
+      const target = document.getElementById(targetId);
+      if (!target) return;
+
+      const headerOffset = 100;
+      const lenis = window.__lenis;
+
+      if (lenis) {
+        lenis.scrollTo(target, { offset: -headerOffset, duration: 1 });
+        return;
+      }
+
+      const top = target.getBoundingClientRect().top + window.scrollY - headerOffset;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+
+    function setActiveLink(targetId) {
+      links.forEach((link) => link.classList.remove('active'));
+
+      links.forEach((link) => {
+        if (link.getAttribute('data-slug') === targetId) {
+          link.classList.add('active');
+        }
+      });
+
+      if (window.location.hash.slice(1) !== targetId) {
+        history.replaceState(null, '', '#' + targetId);
+      }
+    }
+
+    links.forEach((link) => {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        const targetId = link.getAttribute('data-slug');
+        if (!targetId) return;
+
+        scrollToElement(targetId);
+        setActiveLink(targetId);
+
+        const mobile = link.closest('.toc-mobile');
+        if (mobile instanceof HTMLDetailsElement) {
+          mobile.open = false;
+        }
+      });
+    });
+
+    const observer = new IntersectionObserver(
+      function (entries) {
+        const visibleEntries = entries.filter((entry) => entry.isIntersecting);
+        if (visibleEntries.length > 0) {
+          const visibleEntry = visibleEntries.reduce(function (prev, current) {
+            return prev.boundingClientRect.top < current.boundingClientRect.top ? prev : current;
+          });
+          setActiveLink(visibleEntry.target.id);
+        }
+      },
+      { rootMargin: '-10% 0px -70% 0px' }
+    );
+
+    headings.forEach(function (heading) {
+      observer.observe(heading);
+    });
+
+    function handleInitialHash() {
+      const hash = window.location.hash;
+      if (!hash) return;
+
+      setTimeout(function () {
+        const targetId = hash.slice(1);
+        scrollToElement(targetId);
+        setActiveLink(targetId);
+      }, 300);
+    }
+
+    function handleHashChange() {
+      const hash = window.location.hash;
+      if (!hash) return;
+      const targetId = hash.slice(1);
+      scrollToElement(targetId);
+      setActiveLink(targetId);
+    }
+
+    handleInitialHash();
+    window.addEventListener('popstate', handleInitialHash);
+    window.addEventListener('hashchange', handleHashChange);
+    window.addEventListener('load', function () {
+      setTimeout(handleInitialHash, 100);
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initTableOfContents);
+  } else {
+    initTableOfContents();
+  }
+</script><article class="max-w-4xl mx-auto px-2 md:px-6 pt-8 md:pt-32 pb-16 page-reveal"><header class="mb-12"><h1 class="text-4xl md:text-5xl font-semibold text-gray-900 dark:text-white mb-6 tracking-tight leading-tight">[I Am I 年度简报] – 2022</h1><div class="flex flex-wrap items-center gap-3 text-sm font-light"><time datetime="2022-12-31T15:22:03.000Z" class="text-[#86868b] dark:text-gray-400 tracking-wide">Dec 31, 2022</time><span class="text-[#d2d2d7] dark:text-gray-500 flex items-center" aria-hidden="true">|</span><span class="text-[#86868b] dark:text-gray-400 tracking-wide" aria-label="阅读时间 10 min read">10 min read</span><span class="text-[#d2d2d7] dark:text-gray-500 flex items-center" aria-hidden="true">|</span><nav class="flex items-center gap-3" aria-label="文章分类"><a href="/categories/生活.html" class="text-[#86868b] dark:text-gray-400 hover:text-accent dark:hover:text-accent-soft transition-colors duration-300 tracking-wide font-light" aria-label="查看分类 生活 下的所有文章">生活</a></nav><span class="text-[#d2d2d7] dark:text-gray-500 flex items-center" aria-hidden="true">|</span><nav class="flex items-center gap-2" aria-label="文章标签"><a href="/tags/总结.html" class="text-[#86868b] dark:text-gray-400 hover:text-accent dark:hover:text-accent-soft transition-colors duration-300 tracking-wide font-light" aria-label="查看标签 总结 下的所有文章">总结</a><span class="text-[#d2d2d7] dark:text-gray-500" aria-hidden="true">·</span><a href="/tags/简报.html" class="text-[#86868b] dark:text-gray-400 hover:text-accent dark:hover:text-accent-soft transition-colors duration-300 tracking-wide font-light" aria-label="查看标签 简报 下的所有文章">简报</a></nav></div></header><nav class="toc" aria-label="文章目录" data-lenis-prevent data-toc-variant="mobile" data-astro-cid-36aw5xt5><details class="toc-mobile" data-astro-cid-36aw5xt5><summary class="toc-mobile-summary soft-press" data-astro-cid-36aw5xt5><span class="toc-mobile-label" data-astro-cid-36aw5xt5>章节目录</span><span class="toc-mobile-meta" data-astro-cid-36aw5xt5>6 节</span><svg class="toc-mobile-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-astro-cid-36aw5xt5><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.17l3.71-3.94a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" data-astro-cid-36aw5xt5></path></svg></summary><div class="toc-mobile-list" data-astro-cid-36aw5xt5><a href="#站点" class="toc-link toc-mobile-link soft-hover is-h2" data-slug="站点" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>01</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>站点</span></a><a href="#代码" class="toc-link toc-mobile-link soft-hover is-h2" data-slug="代码" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>02</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>代码</span></a><a href="#我" class="toc-link toc-mobile-link soft-hover is-h2" data-slug="我" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>03</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>我</span></a><a href="#学业" class="toc-link toc-mobile-link soft-hover is-h2" data-slug="学业" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>04</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>学业</span></a><a href="#展望" class="toc-link toc-mobile-link soft-hover is-h2" data-slug="展望" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>05</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>展望</span></a><a href="#写在后面" class="toc-link toc-mobile-link soft-hover is-h2" data-slug="写在后面" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>06</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>写在后面</span></a></div></details></nav><div class="lightbox-wrapper" data-astro-cid-qm5jprbk><section id="article" class="prose prose-lg max-w-none dark:prose-invert" aria-label="文章正文"><meta name="encrypted" content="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"><div class="flex flex-col items-center justify-center min-h-[300px] pb-16"><div class="w-full max-w-sm"><div class="text-center mb-8"><div class="inline-flex items-center justify-center w-16 h-16 bg-gray-100 dark:bg-gray-800 rounded-xl mb-4"><svg class="w-8 h-8 text-gray-600 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg></div><h3 class="text-xl font-bold text-gray-900 dark:text-gray-100 mb-2">内容已加密</h3><p class="text-sm text-gray-500 dark:text-gray-400 font-light">请输入密码查看完整内容</p></div><div class="space-y-4 relative"><div class="relative"><input id="password" class="w-full px-4 py-3 text-base bg-gray-100 dark:bg-gray-800 rounded-xl border border-black/5 dark:border-white/10
+            placeholder:text-gray-400 dark:placeholder:text-gray-500
+            focus:ring-2 focus:ring-gray-900/20 dark:focus:ring-gray-100/20 focus:bg-white dark:focus:bg-gray-900
+            transition-colors duration-300 ease-out" placeholder="输入密码" type="password" autocomplete="off" autofocus><div id="loading-indicator" class="hidden absolute right-3 top-1/2 -translate-y-1/2"><div class="animate-spin h-5 w-5 border-2 border-gray-400 dark:border-gray-500 border-t-transparent rounded-full"></div></div></div><button id="password-btn" class="w-full px-4 py-3 text-base font-medium
+          bg-gray-900 dark:bg-gray-100 text-white dark:text-gray-900 rounded-xl
+          hover:bg-gray-800 dark:hover:bg-gray-200 active:bg-gray-900 dark:active:bg-gray-300
+          transition-colors duration-300 ease-out
+          disabled:opacity-50 disabled:cursor-not-allowed
+          focus:ring-2 focus:ring-gray-900/20 dark:focus:ring-gray-100/20 focus:outline-none">解锁内容</button><p id="error-message" class="pointer-events-none absolute left-0 right-0 top-full mt-3 text-center text-sm text-red-500 dark:text-red-400 opacity-0 translate-y-1 transition-all duration-200" role="alert" aria-live="polite"></p></div></div></div><script data-astro-rerun>
+  const CRYPTO_CONFIG = {
+    saltLength: 16,
+    ivLength: 16,
+    iterations: 100000,
+    keyLength: 256,
+    algorithm: 'AES-CBC',
+    hashAlgorithm: 'SHA-256',
+    keyDerivation: 'PBKDF2'
+  };
+
+  async function deriveKey(password, salt) {
+    const encoder = new TextEncoder();
+    const keyData = encoder.encode(password);
+    
+    const baseKey = await crypto.subtle.importKey(
+      'raw',
+      keyData,
+      { name: CRYPTO_CONFIG.keyDerivation },
+      false,
+      ['deriveBits', 'deriveKey']
+    );
+    
+    return await crypto.subtle.deriveKey(
+      {
+        name: CRYPTO_CONFIG.keyDerivation,
+        salt,
+        iterations: CRYPTO_CONFIG.iterations,
+        hash: CRYPTO_CONFIG.hashAlgorithm
+      },
+      baseKey,
+      { name: CRYPTO_CONFIG.algorithm, length: CRYPTO_CONFIG.keyLength },
+      false,
+      ['decrypt']
+    );
+  }
+
+  async function decrypt(encryptedData, password) {
+    if (!encryptedData || !password) {
+      throw new Error('加密数据和密码不能为空');
+    }
+
+    try {
+      const decoder = new TextDecoder();
+      
+      const combinedData = new Uint8Array(
+        atob(encryptedData)
+          .split('')
+          .map(c => c.charCodeAt(0))
+      );
+      
+      const salt = combinedData.slice(0, CRYPTO_CONFIG.saltLength);
+      const iv = combinedData.slice(
+        CRYPTO_CONFIG.saltLength, 
+        CRYPTO_CONFIG.saltLength + CRYPTO_CONFIG.ivLength
+      );
+      const encrypted = combinedData.slice(CRYPTO_CONFIG.saltLength + CRYPTO_CONFIG.ivLength);
+      
+      const key = await deriveKey(password, salt);
+      
+      const decryptedData = await crypto.subtle.decrypt(
+        { name: CRYPTO_CONFIG.algorithm, iv },
+        key,
+        encrypted
+      );
+      
+      return decoder.decode(decryptedData);
+    } catch (error) {
+      throw new Error('密码错误或数据损坏');
+    }
+  }
+
+  let errorTimer;
+
+  function clearError() {
+    const errorElement = document.getElementById("error-message");
+    const input = document.getElementById("password");
+    if (errorElement) {
+      errorElement.textContent = "";
+      errorElement.classList.add("opacity-0", "translate-y-1");
+      errorElement.classList.remove("opacity-100", "translate-y-0");
+    }
+    input?.classList.remove("encrypt-input-error", "encrypt-shake");
+    if (errorTimer) {
+      clearTimeout(errorTimer);
+      errorTimer = null;
+    }
+  }
+
+  function showError(message) {
+    const errorElement = document.getElementById("error-message");
+    const input = document.getElementById("password");
+    if (!errorElement || !input) return;
+
+    clearError();
+    errorElement.textContent = message;
+    errorElement.classList.remove("opacity-0", "translate-y-1");
+    errorElement.classList.add("opacity-100", "translate-y-0");
+
+    input.classList.add("encrypt-input-error", "encrypt-shake");
+    input.addEventListener(
+      "animationend",
+      () => input.classList.remove("encrypt-shake"),
+      { once: true }
+    );
+
+    errorTimer = setTimeout(clearError, 3000);
+  }
+
+  function setLoading(isLoading) {
+    const loadingIndicator = document.getElementById("loading-indicator");
+    const submitButton = document.getElementById("password-btn");
+    const input = document.getElementById("password");
+    
+    if (loadingIndicator && submitButton && input) {
+      if (isLoading) {
+        loadingIndicator.classList.remove("hidden");
+        submitButton.disabled = true;
+        input.disabled = true;
+      } else {
+        loadingIndicator.classList.add("hidden");
+        submitButton.disabled = false;
+        input.disabled = false;
+      }
+    }
+  }
+
+  function initializeDecryption() {
+    const encrypted = document
+      .querySelector("meta[name=encrypted]")
+      ?.getAttribute("content");
+    const input = document.getElementById("password");
+    const btn = document.getElementById("password-btn");
+    const article = document.querySelector("#article");
+
+    if (!encrypted || !input || !btn || !article) {
+      console.warn('解密组件初始化失败：缺少必要元素');
+      return;
+    }
+
+    const handleSubmit = async () => {
+      const password = input.value.trim();
+      if (!password) {
+        showError("请输入密码");
+        input.focus();
+        return;
+      }
+
+      setLoading(true);
+      try {
+        const html = await decrypt(encrypted, password);
+        article.innerHTML = html;
+        input.value = "";
+        
+        const container = input.closest('.flex');
+        if (container) {
+          container.style.display = 'none';
+        }
+      } catch (error) {
+        showError(error.message || "解密失败，请重试");
+        input.focus();
+        input.select();
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    btn.addEventListener("click", handleSubmit);
+    input.addEventListener("keypress", (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        handleSubmit();
+      }
+    });
+
+    input.addEventListener("input", clearError);
+  }
+
+  initializeDecryption();
+</script></section><footer class="mt-12 pt-8 border-t border-gray-200 dark:border-gray-700"><div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl text-sm text-gray-700 dark:text-gray-300 space-y-2 relative overflow-hidden transition-colors duration-300"><svg class="absolute -top-11 -right-8 w-40 h-40 opacity-10 pointer-events-none text-gray-600 dark:text-gray-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512" aria-hidden="true"><path fill="currentColor" d="M245.8 214.9l-33.2 17.3c-9.4-19.6-25.2-20-27.4-20-22.2 0-33.3 14.6-33.3 43.9 0 23.5 9.2 43.8 33.3 43.8 14.4 0 24.6-7 30.5-21.3l30.6 15.5a73.2 73.2 0 01-65.1 39c-22.6 0-74-10.3-74-77 0-58.7 43-77 72.6-77 30.8-.1 52.7 11.9 66 35.8zm143 0l-32.7 17.3c-9.5-19.8-25.7-20-27.9-20-22.1 0-33.2 14.6-33.2 43.9 0 23.5 9.2 43.8 33.2 43.8 14.5 0 24.7-7 30.5-21.3l31 15.5c-2 3.8-21.3 39-65 39-22.7 0-74-9.9-74-77 0-58.7 43-77 72.6-77C354 179 376 191 389 214.8zM247.7 8C104.7 8 0 123 0 256c0 138.4 113.6 248 247.6 248C377.5 504 496 403 496 256 496 118 389.4 8 247.6 8zm.8 450.8c-112.5 0-203.7-93-203.7-202.8 0-105.5 85.5-203.3 203.8-203.3A201.7 201.7 0 01451.3 256c0 121.7-99.7 202.9-202.9 202.9z"></path></svg><div class="relative z-10 space-y-2"><div><strong>本文作者：</strong><span>iami233</span></div><div><strong>本文链接：</strong><a href="https://5ime.cn/hello-2023.html" target="_blank" rel="noopener" class="text-accent dark:text-accent-soft hover:opacity-80 break-all transition-colors duration-300">https://5ime.cn/hello-2023.html</a></div><div><strong>版权声明：</strong><span>本文采用 </span><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/cn/" target="_blank" rel="noopener noreferrer" class="text-accent dark:text-accent-soft hover:opacity-80 transition-colors duration-300">CC BY-NC-SA 4.0 CN</a><span> 协议进行许可</span></div></div></div></footer><div class="mt-12"><div id="waline" class="transition-colors duration-300" data-server-url="https://comment.5ime.cn"></div><script type="module" src="/_astro/Comment.astro_astro_type_script_index_0_lang.BJdcbWE0.js"></script></div></div><div id="custom-lightbox" class="lightbox" style="display: none;" data-astro-cid-qm5jprbk><div id="lightbox-images" data-astro-cid-qm5jprbk></div><div class="toolbar" data-astro-cid-qm5jprbk><div class="counter" data-astro-cid-qm5jprbk><span data-astro-cid-qm5jprbk><b id="current" data-astro-cid-qm5jprbk>1</b>/<span id="total" data-astro-cid-qm5jprbk>0</span></span></div><div class="nav" data-astro-cid-qm5jprbk><div class="btn" id="prev" data-astro-cid-qm5jprbk><svg width="20" height="20" viewBox="0 0 48 48" fill="none" data-astro-cid-qm5jprbk><path d="M31 36L19 24L31 12" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-qm5jprbk></path></svg></div><div class="btn" id="next" data-astro-cid-qm5jprbk><svg width="20" height="20" viewBox="0 0 48 48" fill="none" data-astro-cid-qm5jprbk><path d="M19 12L31 24L19 36" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-qm5jprbk></path></svg></div></div><div class="btn" id="close" data-astro-cid-qm5jprbk><svg width="16" height="16" viewBox="0 0 48 48" fill="none" data-astro-cid-qm5jprbk><path d="M8 8L40 40M8 40L40 8" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-qm5jprbk></path></svg></div></div></div><script type="module">var o=class{index=0;images=[];elements;constructor(){this.elements={lightbox:document.getElementById("custom-lightbox"),container:document.getElementById("lightbox-images"),prev:document.getElementById("prev"),next:document.getElementById("next"),close:document.getElementById("close"),current:document.getElementById("current"),total:document.getElementById("total")},this.init()}init(){this.elements.lightbox.parentElement!==document.body&&document.body.appendChild(this.elements.lightbox),this.elements.prev.onclick=()=>this.navigate(-1),this.elements.next.onclick=()=>this.navigate(1),this.elements.close.onclick=()=>this.close(),this.elements.lightbox.onclick=e=>{e.target===this.elements.lightbox&&this.close()},document.onkeydown=e=>{this.elements.lightbox.style.display==="flex"&&(e.key==="ArrowLeft"?this.navigate(-1):e.key==="ArrowRight"?this.navigate(1):e.key==="Escape"&&this.close())}}open(e,t=0){this.images=e,this.index=t,this.render(),this.elements.lightbox.style.display="flex",this.elements.lightbox.classList.remove("exit"),document.body.style.overflow="hidden"}navigate(e){const t=this.index+e;t>=0&&t<this.images.length&&(this.index=t,this.render())}render(){const{src:e,alt:t}=this.images[this.index],i=new Image;i.onload=()=>{this.elements.container.innerHTML=`<img src="${e}" alt="${t}">`;const n=this.elements.container.querySelector("img");if(window.innerWidth>768){const s=window.innerWidth*.8,l=window.innerHeight*.75;(i.naturalWidth>s||i.naturalHeight>l)&&(n.style.maxWidth=`${s}px`,n.style.maxHeight=`${l}px`)}requestAnimationFrame(()=>n.classList.add("show"))},i.src=e,this.elements.current.textContent=(this.index+1).toString(),this.elements.total.textContent=this.images.length.toString(),this.elements.prev.style.opacity=this.index===0?"0.3":"1",this.elements.next.style.opacity=this.index===this.images.length-1?"0.3":"1"}close(){this.elements.lightbox.classList.add("exit"),document.body.style.overflow="",setTimeout(()=>this.elements.lightbox.style.display="none",300)}};window.customLightbox=new o;</script></article></main><footer class="py-8 px-4 pb-12 text-center text-gray-700 dark:text-gray-400" role="contentinfo" aria-label="网站页脚"><p>&copy; 2026 iami233. All rights reserved.</p></footer><!-- Google Analytics --><script async src="https://www.googletagmanager.com/gtag/js?id=G-8Z68BHM5GN"></script><script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-8Z68BHM5GN');
+</script></body></html><script type="module">function a(){const e=document.getElementById("article");if(e&&window.customLightbox){const c=e.getElementsByTagName("img"),o=[];Array.from(c).forEach((t,n)=>{t.alt||(t.alt=`文章配图 ${n+1}`),o.push({src:t.src,alt:t.alt}),t.style.cursor="pointer",t.addEventListener("click",()=>{window.customLightbox.open(o,n)})})}}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",a,{once:!0}):a();</script><script type="module">document.addEventListener("DOMContentLoaded",()=>{const e=document.querySelectorAll("[data-live-photo]");if(!e.length)return;e.forEach(t=>{t.setAttribute("data-live-photo-initialized","true")});const o=document.createElement("script");o.src="https://cdn.apple-livephotoskit.com/lpk/1/livephotoskit.js",o.async=!0,o.crossOrigin="anonymous",o.onload=()=>{try{const{LivePhotosKit:t}=window,r=t?.Player;if(typeof r!="function"){console.warn("LivePhotosKit Player 不可用，已保留静态图片");return}e.forEach(n=>{try{new r(n)}catch(i){console.warn("LivePhotosKit 单个实例初始化失败，已保留静态图片:",i)}})}catch(t){console.error("LivePhotosKit 初始化失败:",t)}},o.onerror=()=>{console.warn("LivePhotosKit 脚本加载失败，已保留静态图片")},document.head.appendChild(o)});</script><script type="module" src="/_astro/APlayerInit.astro_astro_type_script_index_0_lang.BlZgYz41.js"></script>

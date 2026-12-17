@@ -1,0 +1,720 @@
+<!DOCTYPE html><html lang="zh" data-overlayscrollbars-initialize><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="generator" content="Astro v7.4.13"><title>网络安全技术专业术语</title><meta name="title" content="网络安全技术专业术语"><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="sitemap" href="/sitemap.xml"><link rel="alternate" type="application/atom+xml" title="Hi, I Am I" href="https://5ime.cn/atom.xml"><link rel="preload" href="/fonts/atkinson-regular.woff" as="font" type="font/woff" crossorigin><link rel="preload" href="/fonts/atkinson-bold.woff" as="font" type="font/woff" crossorigin><link rel="canonical" href="https://5ime.cn/21.html"><meta property="og:type" content="website"><meta property="og:url" content="https://5ime.cn/21.html"><meta property="og:title" content="网络安全技术专业术语"><meta property="og:description" content><meta property="twitter:card" content="summary_large_image"><meta property="twitter:url" content="https://5ime.cn/21.html"><meta property="twitter:title" content="网络安全技术专业术语"><meta property="twitter:description" content><!-- 首屏前锁定：暗色主题 + 页面 loading，避免正文闪出 --><script>
+	(function () {
+		const root = document.documentElement;
+		const theme = localStorage.getItem('theme');
+		const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+		if (theme === 'dark' || (!theme && systemPrefersDark)) {
+			root.classList.add('dark');
+		} else {
+			root.classList.remove('dark');
+		}
+
+		root.setAttribute('data-page-loading', '');
+	})();
+</script><style>
+	html[data-page-loading] {
+		overflow: hidden;
+	}
+	html[data-page-loading] body > :not(#page-transition-loader) {
+		visibility: hidden !important;
+	}
+</style><script type="module" src="/_astro/BaseHead.astro_astro_type_script_index_0_lang.UnVUyzTG.js"></script><link rel="stylesheet" href="/_astro/waline.eECZdTsY.css"><link rel="stylesheet" href="/_astro/PageTransitionLoader.Ck9MuL-x.css"><link rel="stylesheet" href="/_astro/_slug_.BGFLGFl2.css"><style>mark[data-astro-cid-etsyzymg]{background-color:#fef08a;border-radius:2px;padding:0 2px}.dark[data-astro-cid-etsyzymg] mark[data-astro-cid-etsyzymg]{background-color:#713f1280}.line-clamp-1[data-astro-cid-etsyzymg]{-webkit-line-clamp:1;-webkit-box-orient:vertical;display:-webkit-box;overflow:hidden}
+</style><script type="module" src="/_astro/page.D5kqAwMB.js"></script></head><body class="bg-white dark:bg-gray-900" data-overlayscrollbars-initialize><style>
+	#page-transition-loader {
+		position: fixed;
+		inset: 0;
+		z-index: 9999;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		margin: 0;
+		font-size: 30px;
+		color: #1a1a1a;
+		/* 必须不透明，否则后面正文会透出来 */
+		background: #ffffff;
+		opacity: 1;
+		transition: none;
+		pointer-events: auto;
+	}
+
+	.dark #page-transition-loader {
+		color: #f3f4f6;
+		background: #111827;
+	}
+
+	#page-transition-loader[data-hidden] {
+		opacity: 0;
+		pointer-events: none;
+		visibility: hidden;
+		transition:
+			opacity var(--fade-sec) ease,
+			visibility 0s linear var(--fade-sec);
+	}
+
+	#page-transition-loader .loading-text {
+		text-align: center;
+		letter-spacing: 0.12em;
+	}
+
+	#page-transition-loader .loading-text span {
+		display: inline-block;
+		margin: 0 0.06em;
+		font-weight: 500;
+		animation: loading02 0.55s infinite alternate;
+		animation-delay: calc(var(--i) * 0.07s);
+	}
+
+	@keyframes loading02 {
+		0% { filter: blur(0); opacity: 1; }
+		100% { filter: blur(2px); opacity: 0.3; }
+	}
+
+	@media (max-width: 640px) {
+		#page-transition-loader { font-size: 24px; }
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		#page-transition-loader .loading-text span { animation: none; }
+	}
+</style><div id="page-transition-loader" role="status" aria-busy="true" aria-label="内容正在载入" data-min-ms="420" data-max-ms="1800" style="--fade-sec:280ms"><div class="loading-text" aria-hidden="true"><span style="--i:0">内</span><span style="--i:1">容</span><span style="--i:2">正</span><span style="--i:3">在</span><span style="--i:4">载</span><span style="--i:5">入</span></div></div><script>
+	(() => {
+		const el = document.getElementById('page-transition-loader');
+		if (!el) return;
+
+		const root = document.documentElement;
+		const minMs = Number(el.dataset.minMs) || 420;
+		const maxMs = Number(el.dataset.maxMs) || 1800;
+		const fadeMs = Number.parseFloat(getComputedStyle(el).getPropertyValue('--fade-sec')) || 280;
+		let t0 = performance.now();
+		let hidden = false;
+		let timer = 0;
+
+		const pauseReveals = () => {
+			document.querySelectorAll('.page-reveal, .page-reveal-item, .hero-reveal-item, .scale-in').forEach((node) => {
+				node.style.animationPlayState = 'paused';
+			});
+		};
+
+		const resumeReveals = () => {
+			document.querySelectorAll('.page-reveal, .page-reveal-item, .hero-reveal-item, .scale-in').forEach((node) => {
+				// 重新触发入场，避免 loading 期间动画已播完
+				node.style.animation = 'none';
+				void node.offsetWidth;
+				node.style.animation = '';
+				node.style.animationPlayState = '';
+			});
+		};
+
+		const hide = () => {
+			if (hidden) return;
+			hidden = true;
+			el.dataset.hidden = '';
+			el.setAttribute('aria-busy', 'false');
+			root.removeAttribute('data-page-loading');
+			resumeReveals();
+			clearTimeout(timer);
+			timer = setTimeout(() => {
+				el.setAttribute('hidden', '');
+			}, fadeMs + 40);
+		};
+
+		const show = () => {
+			hidden = false;
+			t0 = performance.now();
+			el.removeAttribute('hidden');
+			delete el.dataset.hidden;
+			el.setAttribute('aria-busy', 'true');
+			root.setAttribute('data-page-loading', '');
+			pauseReveals();
+			clearTimeout(timer);
+			// 跳转取消时自动收起，避免遮罩挂死
+			timer = setTimeout(() => {
+				if (!document.hidden) hide();
+			}, maxMs);
+		};
+
+		const arm = () => {
+			clearTimeout(timer);
+			timer = setTimeout(hide, Math.max(0, minMs - (performance.now() - t0)));
+		};
+
+		// data-page-loading 已在 BaseHead 首屏脚本里设置
+		pauseReveals();
+
+		document.addEventListener('click', (e) => {
+			if (e.defaultPrevented || e.button !== 0) return;
+			if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+			const a = e.target.closest?.('a[href]');
+			if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+			let url;
+			try {
+				url = new URL(a.href, location.href);
+			} catch {
+				return;
+			}
+			if (url.origin !== location.origin) return;
+			if (url.pathname === location.pathname && url.search === location.search && url.hash) return;
+			show();
+		}, { capture: true });
+
+		if (document.readyState === 'loading') {
+			document.addEventListener('DOMContentLoaded', arm, { once: true });
+		} else {
+			arm();
+		}
+		setTimeout(hide, maxMs);
+		// bfcache 恢复：直接收起；普通 pageshow 不要再 show，否则会在 hide 后闪一下
+		addEventListener('pageshow', (e) => {
+			if (e.persisted) hide();
+			else if (!hidden) arm();
+		});
+		addEventListener('pagehide', show);
+	})();
+</script><header id="header" class="relative md:fixed md:top-4 md:left-0 md:right-0 z-[50] w-full md:pointer-events-none select-none" data-astro-cid-nen7h5rs><!-- PC端工具按钮（位置固定） --><div class="hidden md:flex fixed right-6 top-6 items-center gap-3 z-[70] pointer-events-auto" data-astro-cid-nen7h5rs><button id="search-btn-pc" type="button" class="search-trigger inline-flex h-11 w-11 items-center justify-center rounded-full p-0 transition-all duration-300 ease-out soft-hover soft-press hover:bg-black/5 dark:hover:bg-white/10" aria-label="打开搜索" aria-haspopup="dialog" aria-controls="search-modal" aria-expanded="false"><svg class="block size-5 shrink-0 text-gray-600 dark:text-gray-300 transition-transform duration-300 ease-out" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0z"></path></svg></button><script type="module">function n(){const e=window.openSearchModal;typeof e=="function"&&e()}function t(){document.documentElement.dataset.searchTriggerReady!=="true"&&(document.documentElement.dataset.searchTriggerReady="true",document.addEventListener("click",e=>{e.target?.closest(".search-trigger")&&(e.preventDefault(),n())}))}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",t,{once:!0}):t();</script><button class="theme-toggle inline-flex h-11 w-11 items-center justify-center rounded-full bg-transparent border-none cursor-pointer p-0 transition-colors duration-300 ease-out soft-hover soft-press hover:bg-black/5 dark:hover:bg-white/10" aria-label="切换暗色模式" title="切换暗色模式" data-button="true" data-role="toggle" data-astro-cid-l6lhmie6><span class="icon-stack relative flex size-5 items-center justify-center" data-astro-cid-l6lhmie6><svg class="sun-icon absolute size-5 shrink-0 text-gray-600 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-l6lhmie6><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 1 1 -8 0 4 4 0 1 1 8 0z" data-astro-cid-l6lhmie6></path></svg><svg class="moon-icon absolute size-5 shrink-0 text-gray-600 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-l6lhmie6><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 0 1 8.646 3.646 9.003 9.003 0 0 0 12 21a9.003 9.003 0 0 0 8.354-5.646z" data-astro-cid-l6lhmie6></path></svg></span></button><script>
+(function() {
+	function getSystemTheme() {
+		return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+	}
+
+	function getCurrentTheme() {
+		const saved = localStorage.getItem('theme');
+		return (!saved || saved === 'auto') ? getSystemTheme() : saved;
+	}
+
+	function applyTheme(theme) {
+		// 禁用过渡以防止闪烁
+		const disableTransitions = () => {
+			const css = document.createElement('style');
+			css.setAttribute('type', 'text/css');
+			css.appendChild(document.createTextNode(`* {
+				-webkit-transition: none !important;
+				-moz-transition: none !important;
+				-o-transition: none !important;
+				-ms-transition: none !important;
+				transition: none !important;
+			}`));
+			document.head.appendChild(css);
+			return () => {
+				// 强制重绘
+				window.getComputedStyle(css).opacity;
+				document.head.removeChild(css);
+			};
+		};
+
+		const restore = disableTransitions();
+		document.documentElement.classList.toggle('dark', theme === 'dark');
+		document.documentElement.setAttribute('data-theme', theme);
+		document.querySelectorAll('.theme-toggle').forEach((btn) => {
+			btn.setAttribute('data-theme', theme);
+		});
+		restore();
+	}
+
+	function popToggles() {
+		document.querySelectorAll('.theme-toggle').forEach((btn) => {
+			btn.classList.remove('animate-pop');
+			void btn.offsetWidth;
+			btn.classList.add('animate-pop');
+		});
+	}
+
+	function setRevealOrigin(btn) {
+		const rect = btn.getBoundingClientRect();
+		const x = rect.left + rect.width / 2;
+		const y = rect.top + rect.height / 2;
+		const maxRadius = Math.hypot(
+			Math.max(x, window.innerWidth - x),
+			Math.max(y, window.innerHeight - y)
+		);
+
+		const root = document.documentElement;
+		root.style.setProperty('--theme-reveal-x', `${x}px`);
+		root.style.setProperty('--theme-reveal-y', `${y}px`);
+		root.style.setProperty('--theme-reveal-r', `${maxRadius}px`);
+	}
+
+	function clearRevealOrigin() {
+		const root = document.documentElement;
+		root.style.removeProperty('--theme-reveal-x');
+		root.style.removeProperty('--theme-reveal-y');
+		root.style.removeProperty('--theme-reveal-r');
+		delete root.dataset.themeReveal;
+	}
+
+	async function toggleTheme(event) {
+		const isDark = document.documentElement.classList.contains('dark');
+		const newTheme = isDark ? 'light' : 'dark';
+		localStorage.setItem('theme', newTheme);
+
+		const btn = event.currentTarget;
+		const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+		const canReveal = typeof document.startViewTransition === 'function' && !reducedMotion;
+
+		if (!canReveal) {
+			applyTheme(newTheme);
+			popToggles();
+			return;
+		}
+
+		setRevealOrigin(btn);
+		// light → dark：外扩；dark → light：内收
+		document.documentElement.dataset.themeReveal = newTheme === 'dark' ? 'expand' : 'contract';
+
+		const transition = document.startViewTransition(() => {
+			applyTheme(newTheme);
+		});
+
+		popToggles();
+
+		try {
+			await transition.finished;
+		} catch {
+			// 过渡被跳过/中断时忽略
+		} finally {
+			clearRevealOrigin();
+		}
+	}
+
+	function init() {
+		applyTheme(getCurrentTheme());
+		document.querySelectorAll('.theme-toggle').forEach(btn => {
+			if (!btn.dataset.ready) {
+				btn.addEventListener('click', toggleTheme);
+				btn.dataset.ready = 'true';
+			}
+		});
+	}
+
+	init();
+
+	window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
+		const saved = localStorage.getItem('theme');
+		if (!saved || saved === 'auto') applyTheme(e.matches ? 'dark' : 'light');
+	});
+})();
+</script></div><!-- 主导航胶囊 --><nav id="nav" class="mx-auto flex md:grid md:grid-cols-1 justify-center
+    items-center w-full max-w-[1200px]
+    px-3 py-2 md:py-2.5 md:px-5
+    bg-white/90 dark:bg-gray-900/90
+    md:bg-white/80 md:dark:bg-gray-900/80
+    md:border-transparent
+    rounded-none md:rounded-full
+    transition-colors duration-300 z-[60] md:pointer-events-auto pointer-events-auto select-none" data-astro-cid-nen7h5rs><!-- 汉堡按钮 --><button id="menu-btn" class="md:hidden flex flex-col space-y-1.5 p-2 soft-press select-none" aria-label="菜单" aria-expanded="false" aria-controls="menu" data-astro-cid-nen7h5rs><span class="w-6 h-0.5 bg-current" data-astro-cid-nen7h5rs></span><span class="w-6 h-0.5 bg-current" data-astro-cid-nen7h5rs></span><span class="w-6 h-0.5 bg-current" data-astro-cid-nen7h5rs></span></button><!-- PC导航（胶囊内仅显示这个） --><div class="hidden md:flex justify-center space-x-2 select-none" data-astro-cid-nen7h5rs><a href="/" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft">Home</a><a href="/archive" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft">Blog</a><a href="/links" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft">Links</a><a href="/guestbook" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft">Comment</a><a href="/about" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft">About</a></div><!-- 移动端右侧：搜索 + 主题 --><div class="flex md:hidden ml-auto items-center gap-1 select-none" data-astro-cid-nen7h5rs><button id="search-btn" type="button" class="search-trigger inline-flex h-11 w-11 items-center justify-center rounded-full p-0 transition-all duration-300 ease-out soft-hover soft-press hover:bg-black/5 dark:hover:bg-white/10" aria-label="打开搜索" aria-haspopup="dialog" aria-controls="search-modal" aria-expanded="false"><svg class="block size-5 shrink-0 text-gray-600 dark:text-gray-300 transition-transform duration-300 ease-out" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0z"></path></svg></button><button class="theme-toggle inline-flex h-11 w-11 items-center justify-center rounded-full bg-transparent border-none cursor-pointer p-0 transition-colors duration-300 ease-out soft-hover soft-press hover:bg-black/5 dark:hover:bg-white/10" aria-label="切换暗色模式" title="切换暗色模式" data-button="true" data-role="toggle" data-astro-cid-l6lhmie6><span class="icon-stack relative flex size-5 items-center justify-center" data-astro-cid-l6lhmie6><svg class="sun-icon absolute size-5 shrink-0 text-gray-600 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-l6lhmie6><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 1 1 -8 0 4 4 0 1 1 8 0z" data-astro-cid-l6lhmie6></path></svg><svg class="moon-icon absolute size-5 shrink-0 text-gray-600 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-l6lhmie6><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 0 1 8.646 3.646 9.003 9.003 0 0 0 12 21a9.003 9.003 0 0 0 8.354-5.646z" data-astro-cid-l6lhmie6></path></svg></span></button><script>
+(function() {
+	function getSystemTheme() {
+		return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+	}
+
+	function getCurrentTheme() {
+		const saved = localStorage.getItem('theme');
+		return (!saved || saved === 'auto') ? getSystemTheme() : saved;
+	}
+
+	function applyTheme(theme) {
+		// 禁用过渡以防止闪烁
+		const disableTransitions = () => {
+			const css = document.createElement('style');
+			css.setAttribute('type', 'text/css');
+			css.appendChild(document.createTextNode(`* {
+				-webkit-transition: none !important;
+				-moz-transition: none !important;
+				-o-transition: none !important;
+				-ms-transition: none !important;
+				transition: none !important;
+			}`));
+			document.head.appendChild(css);
+			return () => {
+				// 强制重绘
+				window.getComputedStyle(css).opacity;
+				document.head.removeChild(css);
+			};
+		};
+
+		const restore = disableTransitions();
+		document.documentElement.classList.toggle('dark', theme === 'dark');
+		document.documentElement.setAttribute('data-theme', theme);
+		document.querySelectorAll('.theme-toggle').forEach((btn) => {
+			btn.setAttribute('data-theme', theme);
+		});
+		restore();
+	}
+
+	function popToggles() {
+		document.querySelectorAll('.theme-toggle').forEach((btn) => {
+			btn.classList.remove('animate-pop');
+			void btn.offsetWidth;
+			btn.classList.add('animate-pop');
+		});
+	}
+
+	function setRevealOrigin(btn) {
+		const rect = btn.getBoundingClientRect();
+		const x = rect.left + rect.width / 2;
+		const y = rect.top + rect.height / 2;
+		const maxRadius = Math.hypot(
+			Math.max(x, window.innerWidth - x),
+			Math.max(y, window.innerHeight - y)
+		);
+
+		const root = document.documentElement;
+		root.style.setProperty('--theme-reveal-x', `${x}px`);
+		root.style.setProperty('--theme-reveal-y', `${y}px`);
+		root.style.setProperty('--theme-reveal-r', `${maxRadius}px`);
+	}
+
+	function clearRevealOrigin() {
+		const root = document.documentElement;
+		root.style.removeProperty('--theme-reveal-x');
+		root.style.removeProperty('--theme-reveal-y');
+		root.style.removeProperty('--theme-reveal-r');
+		delete root.dataset.themeReveal;
+	}
+
+	async function toggleTheme(event) {
+		const isDark = document.documentElement.classList.contains('dark');
+		const newTheme = isDark ? 'light' : 'dark';
+		localStorage.setItem('theme', newTheme);
+
+		const btn = event.currentTarget;
+		const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+		const canReveal = typeof document.startViewTransition === 'function' && !reducedMotion;
+
+		if (!canReveal) {
+			applyTheme(newTheme);
+			popToggles();
+			return;
+		}
+
+		setRevealOrigin(btn);
+		// light → dark：外扩；dark → light：内收
+		document.documentElement.dataset.themeReveal = newTheme === 'dark' ? 'expand' : 'contract';
+
+		const transition = document.startViewTransition(() => {
+			applyTheme(newTheme);
+		});
+
+		popToggles();
+
+		try {
+			await transition.finished;
+		} catch {
+			// 过渡被跳过/中断时忽略
+		} finally {
+			clearRevealOrigin();
+		}
+	}
+
+	function init() {
+		applyTheme(getCurrentTheme());
+		document.querySelectorAll('.theme-toggle').forEach(btn => {
+			if (!btn.dataset.ready) {
+				btn.addEventListener('click', toggleTheme);
+				btn.dataset.ready = 'true';
+			}
+		});
+	}
+
+	init();
+
+	window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
+		const saved = localStorage.getItem('theme');
+		if (!saved || saved === 'auto') applyTheme(e.matches ? 'dark' : 'light');
+	});
+})();
+</script></div></nav><!-- 移动端菜单 --><div id="menu" class="md:hidden absolute top-full left-0 right-0
+    bg-white dark:bg-gray-900
+    border-b border-slate-200/80 dark:border-slate-700/50
+    hidden origin-top" data-astro-cid-nen7h5rs><div class="flex flex-col p-2" data-astro-cid-nen7h5rs><a href="/" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft mobile-link w-full px-6 py-4 rounded-xl hover:bg-black/5 dark:hover:bg-white/5 soft-hover select-none">Home</a><a href="/archive" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft mobile-link w-full px-6 py-4 rounded-xl hover:bg-black/5 dark:hover:bg-white/5 soft-hover select-none">Blog</a><a href="/links" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft mobile-link w-full px-6 py-4 rounded-xl hover:bg-black/5 dark:hover:bg-white/5 soft-hover select-none">Links</a><a href="/guestbook" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft mobile-link w-full px-6 py-4 rounded-xl hover:bg-black/5 dark:hover:bg-white/5 soft-hover select-none">Comment</a><a href="/about" class="relative inline-flex items-center px-4 py-3 text-xl tracking-wide transition-colors duration-300 ease-out group text-gray-500 dark:text-gray-400 font-medium hover:text-accent dark:hover:text-accent-soft mobile-link w-full px-6 py-4 rounded-xl hover:bg-black/5 dark:hover:bg-white/5 soft-hover select-none">About</a></div></div></header><script type="module">function s(){const t=document.getElementById("menu-btn"),n=document.getElementById("menu"),l=document.getElementById("header"),d=e=>{!t||!n||(t.classList.toggle("open",e),t.setAttribute("aria-expanded",e?"true":"false"),n.classList.toggle("hidden",!e))};t&&n&&(t.onclick=e=>{e.stopPropagation(),d(n.classList.contains("hidden"))},document.addEventListener("click",()=>d(!1)),n.addEventListener("click",e=>{e.stopPropagation()}),document.querySelectorAll(".mobile-link").forEach(e=>{e.addEventListener("click",()=>d(!1))}));let o=!1;window.addEventListener("scroll",()=>{const e=window.scrollY>60;e!==o&&(l?.toggleAttribute("data-scrolled",e),o=e)},{passive:!0})}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",s,{once:!0}):s();</script><!-- 搜索模态框 --><div id="search-modal" data-time-zone="Asia/Shanghai" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 dark:bg-black/70" role="dialog" aria-modal="true" aria-labelledby="search-modal-title" data-astro-cid-etsyzymg><div class="relative w-full max-w-2xl mx-4 bg-white dark:bg-gray-800 rounded-xl border border-black/10 dark:border-white/10" id="search-modal-content" data-astro-cid-etsyzymg><h2 id="search-modal-title" class="sr-only" data-astro-cid-etsyzymg>站内搜索</h2><!-- 搜索框 --><div class="p-4 border-b border-gray-200 dark:border-gray-700" data-astro-cid-etsyzymg><div class="relative" data-astro-cid-etsyzymg><input type="text" id="search-modal-input" placeholder="输入关键词搜索文章..." class="w-full px-4 py-3 pl-10 pr-10 text-base bg-gray-100 dark:bg-gray-700 rounded-xl border border-transparent
+            placeholder:text-gray-400 dark:placeholder:text-gray-500
+            focus:ring-2 focus:ring-accent/30 focus:border-accent/50 focus:bg-white dark:focus:bg-gray-600
+            focus:outline-none
+            text-gray-900 dark:text-white" autocomplete="off" data-astro-cid-etsyzymg><div class="absolute left-3 top-1/2 -translate-y-1/2" data-astro-cid-etsyzymg><svg class="w-5 h-5 text-gray-400 dark:text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-astro-cid-etsyzymg><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 1 1 -14 0 7 7 0 0 1 14 0z" data-astro-cid-etsyzymg></path></svg></div><button id="search-modal-close" class="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-gray-400 dark:text-gray-500 hover:text-gray-600 dark:hover:text-gray-300 transition-colors" aria-label="关闭搜索" data-astro-cid-etsyzymg><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-astro-cid-etsyzymg><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" data-astro-cid-etsyzymg></path></svg></button></div></div><!-- 搜索结果容器 --><div class="max-h-[60vh] overflow-y-auto" data-lenis-prevent data-astro-cid-etsyzymg><!-- 搜索结果 --><div id="search-modal-results" class="p-4 space-y-3" data-astro-cid-etsyzymg><!-- 结果将在这里动态插入 --></div><!-- 空状态 --><div id="search-modal-empty" class="hidden p-12 text-center" data-astro-cid-etsyzymg><div class="mb-4" data-astro-cid-etsyzymg><svg class="w-12 h-12 text-gray-300 dark:text-gray-600 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-astro-cid-etsyzymg><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 1 1 -14 0 7 7 0 0 1 14 0z" data-astro-cid-etsyzymg></path></svg></div><h3 class="text-base font-medium text-gray-900 dark:text-gray-100 mb-2" data-astro-cid-etsyzymg>未找到相关文章</h3><p class="text-sm text-gray-500 dark:text-gray-400" data-astro-cid-etsyzymg>试试其他关键词</p></div><!-- 加载状态 --><div id="search-modal-loading" class="hidden p-12 text-center" data-astro-cid-etsyzymg><div class="inline-block animate-spin h-6 w-6 border-2 border-gray-400 dark:border-gray-500 border-t-transparent rounded-full" data-astro-cid-etsyzymg></div></div></div><!-- 快捷键提示 --><div class="px-4 py-2 border-t border-gray-200 dark:border-gray-700 text-xs text-gray-500 dark:text-gray-400 flex items-center justify-between" data-astro-cid-etsyzymg><span data-astro-cid-etsyzymg>按 <kbd class="px-1.5 py-0.5 bg-gray-100 dark:bg-gray-700 rounded text-xs" data-astro-cid-etsyzymg>Esc</kbd> 关闭</span><span data-astro-cid-etsyzymg>按 <kbd class="px-1.5 py-0.5 bg-gray-100 dark:bg-gray-700 rounded text-xs" data-astro-cid-etsyzymg>↑</kbd><kbd class="px-1.5 py-0.5 bg-gray-100 dark:bg-gray-700 rounded text-xs ml-1" data-astro-cid-etsyzymg>↓</kbd> 导航</span></div></div></div><script type="module" src="/_astro/SearchModal.astro_astro_type_script_index_0_lang.B04_Quh1.js"></script><main class="min-h-screen" role="main" aria-label="文章内容"><nav class="toc" aria-label="文章目录" data-lenis-prevent data-toc-variant="desktop" data-astro-cid-36aw5xt5><div class="toc-desktop" data-astro-cid-36aw5xt5><div class="toc-list" data-astro-cid-36aw5xt5><a href="#肉鸡" class="toc-link toc-item is-h3" aria-label="肉鸡" data-slug="肉鸡" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>肉鸡</span></a><a href="#木马" class="toc-link toc-item is-h3" aria-label="木马" data-slug="木马" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>木马</span></a><a href="#网页木马" class="toc-link toc-item is-h3" aria-label="网页木马" data-slug="网页木马" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>网页木马</span></a><a href="#挂马" class="toc-link toc-item is-h3" aria-label="挂马" data-slug="挂马" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>挂马</span></a><a href="#后门" class="toc-link toc-item is-h3" aria-label="后门" data-slug="后门" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>后门</span></a><a href="#rootkit" class="toc-link toc-item is-h3" aria-label="Rootkit" data-slug="rootkit" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Rootkit</span></a><a href="#ipc" class="toc-link toc-item is-h3" aria-label="IPC$" data-slug="ipc" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>IPC$</span></a><a href="#弱口令" class="toc-link toc-item is-h3" aria-label="弱口令" data-slug="弱口令" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>弱口令</span></a><a href="#默认共享" class="toc-link toc-item is-h3" aria-label="默认共享" data-slug="默认共享" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>默认共享</span></a><a href="#shell" class="toc-link toc-item is-h3" aria-label="Shell" data-slug="shell" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Shell</span></a><a href="#webshell" class="toc-link toc-item is-h3" aria-label="WebShell" data-slug="webshell" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>WebShell</span></a><a href="#溢出" class="toc-link toc-item is-h3" aria-label="溢出" data-slug="溢出" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>溢出</span></a><a href="#注入" class="toc-link toc-item is-h3" aria-label="注入" data-slug="注入" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>注入</span></a><a href="#注入点" class="toc-link toc-item is-h3" aria-label="注入点" data-slug="注入点" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>注入点</span></a><a href="#内网" class="toc-link toc-item is-h3" aria-label="内网" data-slug="内网" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>内网</span></a><a href="#外网" class="toc-link toc-item is-h3" aria-label="外网" data-slug="外网" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>外网</span></a><a href="#端口" class="toc-link toc-item is-h3" aria-label="端口" data-slug="端口" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>端口</span></a><a href="#3389肉鸡4899肉鸡" class="toc-link toc-item is-h3" aria-label="3389肉鸡/4899肉鸡" data-slug="3389肉鸡4899肉鸡" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>3389肉鸡/4899肉鸡</span></a><a href="#免杀" class="toc-link toc-item is-h3" aria-label="免杀" data-slug="免杀" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>免杀</span></a><a href="#加壳" class="toc-link toc-item is-h3" aria-label="加壳" data-slug="加壳" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>加壳</span></a><a href="#花指令" class="toc-link toc-item is-h3" aria-label="花指令" data-slug="花指令" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>花指令</span></a><a href="#什么是tcpip" class="toc-link toc-item is-h3" aria-label="什么是TCP/IP" data-slug="什么是tcpip" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>什么是TCP/IP</span></a><a href="#什么是路由器" class="toc-link toc-item is-h3" aria-label="什么是路由器" data-slug="什么是路由器" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>什么是路由器</span></a><a href="#什么是蜜罐" class="toc-link toc-item is-h3" aria-label="什么是蜜罐" data-slug="什么是蜜罐" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>什么是蜜罐</span></a><a href="#什么是拒绝服务攻击" class="toc-link toc-item is-h3" aria-label="什么是拒绝服务攻击" data-slug="什么是拒绝服务攻击" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>什么是拒绝服务攻击</span></a><a href="#什么是脚本注入攻击sql-injection" class="toc-link toc-item is-h3" aria-label="什么是脚本注入攻击（SQL Injection）" data-slug="什么是脚本注入攻击sql-injection" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>什么是脚本注入攻击（SQL Injection）</span></a><a href="#什么是防火墙它是如何确保网络安全的" class="toc-link toc-item is-h3" aria-label="什么是防火墙？它是如何确保网络安全的" data-slug="什么是防火墙它是如何确保网络安全的" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>什么是防火墙？它是如何确保网络安全的</span></a><a href="#什么是后门为什么会存在后门" class="toc-link toc-item is-h3" aria-label="什么是后门？为什么会存在后门？" data-slug="什么是后门为什么会存在后门" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>什么是后门？为什么会存在后门？</span></a><a href="#什么叫入侵检测" class="toc-link toc-item is-h3" aria-label="什么叫入侵检测" data-slug="什么叫入侵检测" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>什么叫入侵检测</span></a><a href="#什么叫数据包监测它有什么作用" class="toc-link toc-item is-h3" aria-label="什么叫数据包监测，它有什么作用" data-slug="什么叫数据包监测它有什么作用" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>什么叫数据包监测，它有什么作用</span></a><a href="#什么是nids" class="toc-link toc-item is-h3" aria-label="什么是NIDS" data-slug="什么是nids" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>什么是NIDS</span></a><a href="#什么叫syn包" class="toc-link toc-item is-h3" aria-label="什么叫SYN包" data-slug="什么叫syn包" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>什么叫SYN包</span></a><a href="#加密技术是指什么" class="toc-link toc-item is-h3" aria-label="加密技术是指什么" data-slug="加密技术是指什么" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>加密技术是指什么</span></a><a href="#局域网内部的arp攻击是指什么" class="toc-link toc-item is-h3" aria-label="局域网内部的ARP攻击是指什么" data-slug="局域网内部的arp攻击是指什么" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>局域网内部的ARP攻击是指什么</span></a><a href="#什么叫欺骗攻击它有哪些攻击方式" class="toc-link toc-item is-h3" aria-label="什么叫欺骗攻击？它有哪些攻击方式" data-slug="什么叫欺骗攻击它有哪些攻击方式" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>什么叫欺骗攻击？它有哪些攻击方式</span></a><a href="#嗅探" class="toc-link toc-item is-h3" aria-label="嗅探" data-slug="嗅探" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>嗅探</span></a><a href="#木马trojan-horse" class="toc-link toc-item is-h3" aria-label="木马（Trojan Horse）" data-slug="木马trojan-horse" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>木马（Trojan Horse）</span></a><a href="#肉鸡-1" class="toc-link toc-item is-h3" aria-label="肉鸡" data-slug="肉鸡-1" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>肉鸡</span></a><a href="#跳板" class="toc-link toc-item is-h3" aria-label="跳板" data-slug="跳板" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>跳板</span></a><a href="#弱口令-1" class="toc-link toc-item is-h3" aria-label="弱口令" data-slug="弱口令-1" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>弱口令</span></a><a href="#权限" class="toc-link toc-item is-h3" aria-label="权限" data-slug="权限" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>权限</span></a><a href="#溢出-1" class="toc-link toc-item is-h3" aria-label="溢出" data-slug="溢出-1" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>溢出</span></a><a href="#端口-1" class="toc-link toc-item is-h3" aria-label="端口" data-slug="端口-1" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>端口</span></a><a href="#ip地址" class="toc-link toc-item is-h3" aria-label="IP地址" data-slug="ip地址" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>IP地址</span></a><a href="#arp地址解析协议" class="toc-link toc-item is-h3" aria-label="ARP（地址解析协议）" data-slug="arp地址解析协议" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>ARP（地址解析协议）</span></a><a href="#rarp反向地址解析协议" class="toc-link toc-item is-h3" aria-label="RARP（反向地址解析协议）" data-slug="rarp反向地址解析协议" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>RARP（反向地址解析协议）</span></a><a href="#udp用户数据报协议" class="toc-link toc-item is-h3" aria-label="UDP（用户数据报协议）" data-slug="udp用户数据报协议" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>UDP（用户数据报协议）</span></a><a href="#ftp-文件传输协议" class="toc-link toc-item is-h3" aria-label="FTP (文件传输协议)" data-slug="ftp-文件传输协议" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>FTP (文件传输协议)</span></a><a href="#smtp-简单邮件传输协议" class="toc-link toc-item is-h3" aria-label="SMTP (简单邮件传输协议)" data-slug="smtp-简单邮件传输协议" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>SMTP (简单邮件传输协议)</span></a><a href="#telnet-终端协议" class="toc-link toc-item is-h3" aria-label="TELNET (终端协议)" data-slug="telnet-终端协议" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>TELNET (终端协议)</span></a><a href="#http-超文本传输协议" class="toc-link toc-item is-h3" aria-label="HTTP (超文本传输协议)" data-slug="http-超文本传输协议" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>HTTP (超文本传输协议)</span></a><a href="#tftp-简单文件传输协议" class="toc-link toc-item is-h3" aria-label="TFTP (简单文件传输协议)" data-slug="tftp-简单文件传输协议" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>TFTP (简单文件传输协议)</span></a><a href="#shell-1" class="toc-link toc-item is-h3" aria-label="Shell" data-slug="shell-1" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Shell</span></a><a href="#root" class="toc-link toc-item is-h3" aria-label="Root" data-slug="root" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Root</span></a><a href="#admin" class="toc-link toc-item is-h3" aria-label="Admin" data-slug="admin" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Admin</span></a><a href="#rootshell" class="toc-link toc-item is-h3" aria-label="Rootshell" data-slug="rootshell" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Rootshell</span></a><a href="#exploit" class="toc-link toc-item is-h3" aria-label="Exploit" data-slug="exploit" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Exploit</span></a><a href="#shellcode" class="toc-link toc-item is-h3" aria-label="Shellcode" data-slug="shellcode" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Shellcode</span></a><a href="#acl-访问控制列表" class="toc-link toc-item is-h3" aria-label="ACL (访问控制列表)" data-slug="acl-访问控制列表" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>ACL (访问控制列表)</span></a><a href="#arp-地址解析协议" class="toc-link toc-item is-h3" aria-label="ARP (地址解析协议)" data-slug="arp-地址解析协议" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>ARP (地址解析协议)</span></a><a href="#administrator-account" class="toc-link toc-item is-h3" aria-label="Administrator account" data-slug="administrator-account" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Administrator account</span></a><a href="#arpanet" class="toc-link toc-item is-h3" aria-label="ARPANET" data-slug="arpanet" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>ARPANET</span></a><a href="#access-token" class="toc-link toc-item is-h3" aria-label="Access Token" data-slug="access-token" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Access Token</span></a><a href="#adaptive-speed-leveling" class="toc-link toc-item is-h3" aria-label="Adaptive Speed Leveling" data-slug="adaptive-speed-leveling" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Adaptive Speed Leveling</span></a><a href="#algorithm" class="toc-link toc-item is-h3" aria-label="Algorithm" data-slug="algorithm" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Algorithm</span></a><a href="#alias" class="toc-link toc-item is-h3" aria-label="Alias" data-slug="alias" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Alias</span></a><a href="#anlpasswd" class="toc-link toc-item is-h3" aria-label="Anlpasswd" data-slug="anlpasswd" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Anlpasswd</span></a><a href="#applications" class="toc-link toc-item is-h3" aria-label="Applications" data-slug="applications" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Applications</span></a><a href="#account-lockout" class="toc-link toc-item is-h3" aria-label="Account Lockout" data-slug="account-lockout" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Account Lockout</span></a><a href="#account-policies" class="toc-link toc-item is-h3" aria-label="Account Policies" data-slug="account-policies" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Account Policies</span></a><a href="#accounts" class="toc-link toc-item is-h3" aria-label="Accounts" data-slug="accounts" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Accounts</span></a><a href="#adapter" class="toc-link toc-item is-h3" aria-label="Adapter" data-slug="adapter" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>Adapter</span></a><a href="#上传漏洞" class="toc-link toc-item is-h3" aria-label="上传漏洞" data-slug="上传漏洞" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>上传漏洞</span></a><a href="#webshell-1" class="toc-link toc-item is-h3" aria-label="WebShell" data-slug="webshell-1" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>WebShell</span></a><a href="#暴库" class="toc-link toc-item is-h3" aria-label="暴库" data-slug="暴库" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>暴库</span></a><a href="#暴库方法" class="toc-link toc-item is-h3" aria-label="暴库方法" data-slug="暴库方法" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>暴库方法</span></a><a href="#注入漏洞" class="toc-link toc-item is-h3" aria-label="注入漏洞" data-slug="注入漏洞" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>注入漏洞</span></a><a href="#旁注" class="toc-link toc-item is-h3" aria-label="旁注" data-slug="旁注" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>旁注</span></a><a href="#cookie诈骗" class="toc-link toc-item is-h3" aria-label="COOKIE诈骗" data-slug="cookie诈骗" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>COOKIE诈骗</span></a><a href="#防火墙系统" class="toc-link toc-item is-h3" aria-label="防火墙系统" data-slug="防火墙系统" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>防火墙系统</span></a><a href="#时间戳" class="toc-link toc-item is-h3" aria-label="时间戳" data-slug="时间戳" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>时间戳</span></a><a href="#mysql数据库" class="toc-link toc-item is-h3" aria-label="MySQL数据库" data-slug="mysql数据库" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>MySQL数据库</span></a><a href="#md5验证" class="toc-link toc-item is-h3" aria-label="MD5验证" data-slug="md5验证" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>MD5验证</span></a><a href="#icmp协议" class="toc-link toc-item is-h3" aria-label="ICMP协议" data-slug="icmp协议" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>ICMP协议</span></a><a href="#wap攻击" class="toc-link toc-item is-h3" aria-label="WAP攻击" data-slug="wap攻击" data-astro-cid-36aw5xt5><span class="toc-bar" aria-hidden="true" data-astro-cid-36aw5xt5></span><span class="toc-text" data-astro-cid-36aw5xt5>WAP攻击</span></a></div></div></nav><script>
+  function initTableOfContents() {
+    if (window.__tocInitialized) return;
+    window.__tocInitialized = true;
+
+    const links = document.querySelectorAll('.toc-link');
+    if (!links.length) return;
+
+    const headings = Array.from(links)
+      .map((link) => {
+        const slug = link.getAttribute('data-slug');
+        return slug ? document.getElementById(slug) : null;
+      })
+      .filter((element, index, arr) => element !== null && arr.indexOf(element) === index);
+
+    function scrollToElement(targetId) {
+      const target = document.getElementById(targetId);
+      if (!target) return;
+
+      const headerOffset = 100;
+      const lenis = window.__lenis;
+
+      if (lenis) {
+        lenis.scrollTo(target, { offset: -headerOffset, duration: 1 });
+        return;
+      }
+
+      const top = target.getBoundingClientRect().top + window.scrollY - headerOffset;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+
+    function setActiveLink(targetId) {
+      links.forEach((link) => link.classList.remove('active'));
+
+      links.forEach((link) => {
+        if (link.getAttribute('data-slug') === targetId) {
+          link.classList.add('active');
+        }
+      });
+
+      if (window.location.hash.slice(1) !== targetId) {
+        history.replaceState(null, '', '#' + targetId);
+      }
+    }
+
+    links.forEach((link) => {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        const targetId = link.getAttribute('data-slug');
+        if (!targetId) return;
+
+        scrollToElement(targetId);
+        setActiveLink(targetId);
+
+        const mobile = link.closest('.toc-mobile');
+        if (mobile instanceof HTMLDetailsElement) {
+          mobile.open = false;
+        }
+      });
+    });
+
+    const observer = new IntersectionObserver(
+      function (entries) {
+        const visibleEntries = entries.filter((entry) => entry.isIntersecting);
+        if (visibleEntries.length > 0) {
+          const visibleEntry = visibleEntries.reduce(function (prev, current) {
+            return prev.boundingClientRect.top < current.boundingClientRect.top ? prev : current;
+          });
+          setActiveLink(visibleEntry.target.id);
+        }
+      },
+      { rootMargin: '-10% 0px -70% 0px' }
+    );
+
+    headings.forEach(function (heading) {
+      observer.observe(heading);
+    });
+
+    function handleInitialHash() {
+      const hash = window.location.hash;
+      if (!hash) return;
+
+      setTimeout(function () {
+        const targetId = hash.slice(1);
+        scrollToElement(targetId);
+        setActiveLink(targetId);
+      }, 300);
+    }
+
+    function handleHashChange() {
+      const hash = window.location.hash;
+      if (!hash) return;
+      const targetId = hash.slice(1);
+      scrollToElement(targetId);
+      setActiveLink(targetId);
+    }
+
+    handleInitialHash();
+    window.addEventListener('popstate', handleInitialHash);
+    window.addEventListener('hashchange', handleHashChange);
+    window.addEventListener('load', function () {
+      setTimeout(handleInitialHash, 100);
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initTableOfContents);
+  } else {
+    initTableOfContents();
+  }
+</script><article class="max-w-4xl mx-auto px-2 md:px-6 pt-8 md:pt-32 pb-16 page-reveal"><header class="mb-12"><h1 class="text-4xl md:text-5xl font-semibold text-gray-900 dark:text-white mb-6 tracking-tight leading-tight">网络安全技术专业术语</h1><div class="flex flex-wrap items-center gap-3 text-sm font-light"><time datetime="2017-08-06T05:54:03.000Z" class="text-[#86868b] dark:text-gray-400 tracking-wide">Aug 6, 2017</time><span class="text-[#d2d2d7] dark:text-gray-500 flex items-center" aria-hidden="true">|</span><span class="text-[#86868b] dark:text-gray-400 tracking-wide" aria-label="阅读时间 22 min read">22 min read</span><span class="text-[#d2d2d7] dark:text-gray-500 flex items-center" aria-hidden="true">|</span><nav class="flex items-center gap-3" aria-label="文章分类"><a href="/categories/技术.html" class="text-[#86868b] dark:text-gray-400 hover:text-accent dark:hover:text-accent-soft transition-colors duration-300 tracking-wide font-light" aria-label="查看分类 技术 下的所有文章">技术</a></nav><span class="text-[#d2d2d7] dark:text-gray-500 flex items-center" aria-hidden="true">|</span><nav class="flex items-center gap-2" aria-label="文章标签"><a href="/tags/网络安全.html" class="text-[#86868b] dark:text-gray-400 hover:text-accent dark:hover:text-accent-soft transition-colors duration-300 tracking-wide font-light" aria-label="查看标签 网络安全 下的所有文章">网络安全</a></nav></div></header><nav class="toc" aria-label="文章目录" data-lenis-prevent data-toc-variant="mobile" data-astro-cid-36aw5xt5><details class="toc-mobile" data-astro-cid-36aw5xt5><summary class="toc-mobile-summary soft-press" data-astro-cid-36aw5xt5><span class="toc-mobile-label" data-astro-cid-36aw5xt5>章节目录</span><span class="toc-mobile-meta" data-astro-cid-36aw5xt5>85 节</span><svg class="toc-mobile-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-astro-cid-36aw5xt5><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.17l3.71-3.94a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" data-astro-cid-36aw5xt5></path></svg></summary><div class="toc-mobile-list" data-astro-cid-36aw5xt5><a href="#肉鸡" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="肉鸡" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>01</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>肉鸡</span></a><a href="#木马" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="木马" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>02</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>木马</span></a><a href="#网页木马" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="网页木马" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>03</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>网页木马</span></a><a href="#挂马" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="挂马" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>04</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>挂马</span></a><a href="#后门" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="后门" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>05</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>后门</span></a><a href="#rootkit" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="rootkit" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>06</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Rootkit</span></a><a href="#ipc" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="ipc" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>07</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>IPC$</span></a><a href="#弱口令" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="弱口令" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>08</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>弱口令</span></a><a href="#默认共享" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="默认共享" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>09</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>默认共享</span></a><a href="#shell" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="shell" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>10</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Shell</span></a><a href="#webshell" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="webshell" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>11</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>WebShell</span></a><a href="#溢出" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="溢出" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>12</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>溢出</span></a><a href="#注入" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="注入" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>13</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>注入</span></a><a href="#注入点" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="注入点" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>14</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>注入点</span></a><a href="#内网" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="内网" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>15</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>内网</span></a><a href="#外网" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="外网" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>16</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>外网</span></a><a href="#端口" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="端口" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>17</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>端口</span></a><a href="#3389肉鸡4899肉鸡" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="3389肉鸡4899肉鸡" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>18</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>3389肉鸡/4899肉鸡</span></a><a href="#免杀" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="免杀" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>19</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>免杀</span></a><a href="#加壳" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="加壳" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>20</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>加壳</span></a><a href="#花指令" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="花指令" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>21</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>花指令</span></a><a href="#什么是tcpip" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="什么是tcpip" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>22</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>什么是TCP/IP</span></a><a href="#什么是路由器" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="什么是路由器" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>23</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>什么是路由器</span></a><a href="#什么是蜜罐" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="什么是蜜罐" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>24</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>什么是蜜罐</span></a><a href="#什么是拒绝服务攻击" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="什么是拒绝服务攻击" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>25</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>什么是拒绝服务攻击</span></a><a href="#什么是脚本注入攻击sql-injection" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="什么是脚本注入攻击sql-injection" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>26</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>什么是脚本注入攻击（SQL Injection）</span></a><a href="#什么是防火墙它是如何确保网络安全的" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="什么是防火墙它是如何确保网络安全的" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>27</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>什么是防火墙？它是如何确保网络安全的</span></a><a href="#什么是后门为什么会存在后门" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="什么是后门为什么会存在后门" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>28</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>什么是后门？为什么会存在后门？</span></a><a href="#什么叫入侵检测" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="什么叫入侵检测" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>29</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>什么叫入侵检测</span></a><a href="#什么叫数据包监测它有什么作用" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="什么叫数据包监测它有什么作用" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>30</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>什么叫数据包监测，它有什么作用</span></a><a href="#什么是nids" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="什么是nids" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>31</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>什么是NIDS</span></a><a href="#什么叫syn包" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="什么叫syn包" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>32</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>什么叫SYN包</span></a><a href="#加密技术是指什么" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="加密技术是指什么" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>33</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>加密技术是指什么</span></a><a href="#局域网内部的arp攻击是指什么" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="局域网内部的arp攻击是指什么" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>34</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>局域网内部的ARP攻击是指什么</span></a><a href="#什么叫欺骗攻击它有哪些攻击方式" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="什么叫欺骗攻击它有哪些攻击方式" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>35</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>什么叫欺骗攻击？它有哪些攻击方式</span></a><a href="#嗅探" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="嗅探" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>36</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>嗅探</span></a><a href="#木马trojan-horse" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="木马trojan-horse" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>37</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>木马（Trojan Horse）</span></a><a href="#肉鸡-1" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="肉鸡-1" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>38</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>肉鸡</span></a><a href="#跳板" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="跳板" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>39</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>跳板</span></a><a href="#弱口令-1" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="弱口令-1" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>40</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>弱口令</span></a><a href="#权限" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="权限" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>41</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>权限</span></a><a href="#溢出-1" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="溢出-1" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>42</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>溢出</span></a><a href="#端口-1" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="端口-1" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>43</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>端口</span></a><a href="#ip地址" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="ip地址" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>44</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>IP地址</span></a><a href="#arp地址解析协议" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="arp地址解析协议" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>45</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>ARP（地址解析协议）</span></a><a href="#rarp反向地址解析协议" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="rarp反向地址解析协议" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>46</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>RARP（反向地址解析协议）</span></a><a href="#udp用户数据报协议" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="udp用户数据报协议" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>47</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>UDP（用户数据报协议）</span></a><a href="#ftp-文件传输协议" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="ftp-文件传输协议" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>48</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>FTP (文件传输协议)</span></a><a href="#smtp-简单邮件传输协议" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="smtp-简单邮件传输协议" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>49</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>SMTP (简单邮件传输协议)</span></a><a href="#telnet-终端协议" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="telnet-终端协议" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>50</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>TELNET (终端协议)</span></a><a href="#http-超文本传输协议" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="http-超文本传输协议" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>51</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>HTTP (超文本传输协议)</span></a><a href="#tftp-简单文件传输协议" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="tftp-简单文件传输协议" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>52</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>TFTP (简单文件传输协议)</span></a><a href="#shell-1" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="shell-1" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>53</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Shell</span></a><a href="#root" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="root" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>54</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Root</span></a><a href="#admin" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="admin" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>55</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Admin</span></a><a href="#rootshell" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="rootshell" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>56</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Rootshell</span></a><a href="#exploit" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="exploit" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>57</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Exploit</span></a><a href="#shellcode" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="shellcode" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>58</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Shellcode</span></a><a href="#acl-访问控制列表" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="acl-访问控制列表" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>59</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>ACL (访问控制列表)</span></a><a href="#arp-地址解析协议" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="arp-地址解析协议" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>60</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>ARP (地址解析协议)</span></a><a href="#administrator-account" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="administrator-account" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>61</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Administrator account</span></a><a href="#arpanet" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="arpanet" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>62</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>ARPANET</span></a><a href="#access-token" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="access-token" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>63</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Access Token</span></a><a href="#adaptive-speed-leveling" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="adaptive-speed-leveling" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>64</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Adaptive Speed Leveling</span></a><a href="#algorithm" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="algorithm" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>65</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Algorithm</span></a><a href="#alias" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="alias" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>66</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Alias</span></a><a href="#anlpasswd" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="anlpasswd" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>67</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Anlpasswd</span></a><a href="#applications" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="applications" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>68</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Applications</span></a><a href="#account-lockout" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="account-lockout" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>69</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Account Lockout</span></a><a href="#account-policies" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="account-policies" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>70</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Account Policies</span></a><a href="#accounts" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="accounts" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>71</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Accounts</span></a><a href="#adapter" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="adapter" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>72</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>Adapter</span></a><a href="#上传漏洞" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="上传漏洞" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>73</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>上传漏洞</span></a><a href="#webshell-1" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="webshell-1" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>74</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>WebShell</span></a><a href="#暴库" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="暴库" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>75</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>暴库</span></a><a href="#暴库方法" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="暴库方法" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>76</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>暴库方法</span></a><a href="#注入漏洞" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="注入漏洞" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>77</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>注入漏洞</span></a><a href="#旁注" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="旁注" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>78</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>旁注</span></a><a href="#cookie诈骗" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="cookie诈骗" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>79</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>COOKIE诈骗</span></a><a href="#防火墙系统" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="防火墙系统" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>80</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>防火墙系统</span></a><a href="#时间戳" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="时间戳" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>81</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>时间戳</span></a><a href="#mysql数据库" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="mysql数据库" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>82</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>MySQL数据库</span></a><a href="#md5验证" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="md5验证" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>83</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>MD5验证</span></a><a href="#icmp协议" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="icmp协议" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>84</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>ICMP协议</span></a><a href="#wap攻击" class="toc-link toc-mobile-link soft-hover is-h3" data-slug="wap攻击" data-astro-cid-36aw5xt5><span class="toc-mobile-index" data-astro-cid-36aw5xt5>85</span><span class="toc-mobile-text" data-astro-cid-36aw5xt5>WAP攻击</span></a></div></details></nav><div class="lightbox-wrapper" data-astro-cid-qm5jprbk><section id="article" class="prose prose-lg max-w-none dark:prose-invert" aria-label="文章正文"><h3 id="肉鸡">肉鸡</h3>
+<p>肉鸡是指那些可以被远程控制的电脑，通常包括Windows系统和UNIX/Linux系统，可以是个人电脑或大型服务器。我们可以像操作自己的电脑一样操作它们，而不被使用者察觉。</p>
+<h3 id="木马">木马</h3>
+<p>木马是伪装成正常程序的恶意软件，当运行这些程序时，它们会获得系统的控制权。许多黑客使用木马程序来控制他人的电脑。</p>
+<h3 id="网页木马">网页木马</h3>
+<p>网页木马伪装成普通网页文件或将恶意代码插入正常网页中。当有人访问这些网页时，网页木马会利用浏览器漏洞在访问者电脑上执行。</p>
+<h3 id="挂马">挂马</h3>
+<p>挂马是在网站文件中植入网页木马或将恶意代码潜入正常网页中，使浏览者受到攻击。</p>
+<h3 id="后门">后门</h3>
+<p>后门指攻击者在控制目标主机后植入的隐秘程序或修改设置，使得攻击者可以随时重新控制这台电脑。</p>
+<h3 id="rootkit">Rootkit</h3>
+<p>Rootkit是一种工具，用来隐藏攻击者的行踪并保留root访问权限。</p>
+<h3 id="ipc">IPC$</h3>
+<p>IPC$是Windows系统中用于进程间通信的命名管道资源。</p>
+<h3 id="弱口令">弱口令</h3>
+<p>弱口令指的是那些强度不足、容易被猜解的密码，如<code>123</code>、<code>abc</code>等。</p>
+<h3 id="默认共享">默认共享</h3>
+<p>默认共享是Windows系统开启共享服务时自动启用的隐藏共享。</p>
+<h3 id="shell">Shell</h3>
+<p>Shell是命令执行环境，例如Windows中的命令提示符。</p>
+<h3 id="webshell">WebShell</h3>
+<p>WebShell是一种网页文件形式的后门，常见于asp、php、jsp文件中，允许攻击者通过浏览器控制服务器。</p>
+<h3 id="溢出">溢出</h3>
+<p>缓冲区溢出是由于程序未正确检测输入数据导致的安全问题，分为堆溢出和栈溢出。</p>
+<h3 id="注入">注入</h3>
+<p>SQL注入是攻击者利用安全漏洞注入恶意数据库查询代码的行为。</p>
+<h3 id="注入点">注入点</h3>
+<p>注入点是攻击者可以进行SQL注入的数据库连接处。</p>
+<h3 id="内网">内网</h3>
+<p>内网指的是局域网，如网吧、校园网、公司内部网等。内网IP地址范围通常包括：</p>
+<pre class="astro-code github-dark line-numbers" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line" data-line="1"><span>10.0.0.0 — 10.255.255.255</span></span>
+<span class="line" data-line="2"><span>172.16.0.0 — 172.31.255.255</span></span>
+<span class="line" data-line="3"><span>192.168.0.0 — 192.168.255.255</span></span></code></pre>
+<h3 id="外网">外网</h3>
+<p>外网指直接连接到互联网的网络。</p>
+<h3 id="端口">端口</h3>
+<p>端口是数据传输通道，每个开放的端口通常对应一个服务。</p>
+<h3 id="3389肉鸡4899肉鸡">3389肉鸡/4899肉鸡</h3>
+<p>3389肉鸡是指使用Windows终端服务默认端口（3389）被控制的电脑。4899肉鸡是指使用Radmin软件默认端口（4899）被控制的电脑。</p>
+<h3 id="免杀">免杀</h3>
+<p>免杀技术包括加壳、加密、修改特征码、加花指令等，用以绕过杀毒软件的检测。</p>
+<h3 id="加壳">加壳</h3>
+<p>加壳是利用特殊算法改变exe或DLL文件编码的技术，用于缩小文件体积、加密程序或避开杀毒软件。</p>
+<h3 id="花指令">花指令</h3>
+<p>花指令是指通过跳转等汇编指令让杀毒软件无法正确识别病毒文件结构的技术。</p>
+<h3 id="什么是tcpip">什么是TCP/IP</h3>
+<p>TCP/IP（传输控制协议/互联网协议）是一套互联网上最基本的通信协议，它定义了电子设备如何在网络上交换数据。</p>
+<h3 id="什么是路由器">什么是路由器</h3>
+<p>路由器是一种网络设备，用于连接多个网络，并在网络之间转发数据包。它根据数据包的目标IP地址决定其路由路径。</p>
+<h3 id="什么是蜜罐">什么是蜜罐</h3>
+<p>蜜罐是一种安全机制，用于模仿可能易受攻击的系统，以吸引并记录攻击者的活动，帮助网络管理员识别潜在的安全威胁。</p>
+<h3 id="什么是拒绝服务攻击">什么是拒绝服务攻击</h3>
+<p>拒绝服务攻击（DoS攻击）是一种网络攻击，目的是使网络服务或资源不可用，通常通过过度的请求来使系统超载。</p>
+<h3 id="什么是脚本注入攻击sql-injection">什么是脚本注入攻击（SQL Injection）</h3>
+<p>脚本注入攻击，尤其是SQL注入，是一种代码注入技术，攻击者通过将恶意SQL语句注入数据库查询，从而绕过安全措施，执行未授权的数据库命令。</p>
+<h3 id="什么是防火墙它是如何确保网络安全的">什么是防火墙？它是如何确保网络安全的</h3>
+<p>防火墙是一种安全设备，可以是软件或硬件，用于控制进出网络的数据流。它根据一组预定义的规则阻止或允许数据包，从而保护网络不受未经授权的访问和威胁。</p>
+<h3 id="什么是后门为什么会存在后门">什么是后门？为什么会存在后门？</h3>
+<p>后门是指故意在计算机系统或软件中设置的隐藏路径，允许远程访问而无需常规认证。后门可能由开发者为了远程维护留下，也可能由攻击者为了非法访问植入。</p>
+<h3 id="什么叫入侵检测">什么叫入侵检测</h3>
+<p>入侵检测是指监测和分析网络或系统活动以识别可能的恶意活动的过程。这一过程通常由入侵检测系统（IDS）执行。</p>
+<h3 id="什么叫数据包监测它有什么作用">什么叫数据包监测，它有什么作用</h3>
+<p>数据包监测指的是监控网络中传输的数据包，以识别和防止网络攻击。它有助于确保数据的安全性，防止数据泄露和网络入侵。</p>
+<h3 id="什么是nids">什么是NIDS</h3>
+<p>NIDS（网络入侵检测系统）是一种监测整个网络流量以识别潜在攻击模式的系统。</p>
+<h3 id="什么叫syn包">什么叫SYN包</h3>
+<p>SYN包是TCP连接建立过程中的一个步骤，用于开始一个TCP会话。在三次握手协议中，SYN包是第一次交换的信号。</p>
+<h3 id="加密技术是指什么">加密技术是指什么</h3>
+<p>加密技术指的是通过使用算法（密码）将信息转换成只有授权方可解读的形式，以保护数据的隐私和完整性。</p>
+<h3 id="局域网内部的arp攻击是指什么">局域网内部的ARP攻击是指什么</h3>
+<p>ARP攻击是一种欺骗性网络活动，攻击者通过发送伪造的ARP（地址解析协议）消息来链接网络设备的IP地址与错误的MAC地址，从而中断网络通信。</p>
+<h3 id="什么叫欺骗攻击它有哪些攻击方式">什么叫欺骗攻击？它有哪些攻击方式</h3>
+<p>欺骗攻击是指通过假装成受信任的实体来欺骗用户或系统，常见的方式包括IP欺骗、ARP欺骗、DNS欺骗等。这些攻击旨在窃取信息、散布恶意软件或中断服务。</p>
+<h3 id="嗅探">嗅探</h3>
+<p>嗅探是指在计算机网络中捕获流经网络的数据包的过程。在共享网络环境中，由于通信通道是共享的，因此网络上的计算机可以接收到发送给其他计算机的信息。嗅探可以用于网络管理或非法地监听网络通信。</p>
+<h3 id="木马trojan-horse">木马（Trojan Horse）</h3>
+<p>木马，全称为特洛伊木马，是一种恶意软件，设计用来在看似无害的程序中隐藏其恶意功能。它得名于希腊神话中的一个故事，其中希腊战士使用隐藏在一个巨大木马雕像内的方式秘密进入特洛伊城进行攻击。</p>
+<h3 id="肉鸡-1">肉鸡</h3>
+<p>在网络术语中，“肉鸡”指的是被黑客控制的计算机。黑客可以远程操控这些计算机执行各种操作，而计算机的真正主人并不知情。</p>
+<h3 id="跳板">跳板</h3>
+<p>跳板是指被攻击者用作中间站点的计算机，通过它们来进一步攻击其他系统。这样做可以帮助攻击者隐藏自己的真实身份。</p>
+<h3 id="弱口令-1">弱口令</h3>
+<p>弱口令是指那些容易被猜测的密码，例如与用户名相同、过于简单或为空的密码。这些密码容易被攻击者利用，从而危及账户的安全。</p>
+<h3 id="权限">权限</h3>
+<p>在计算机系统中，权限是指用户或程序对文件、目录和服务的访问控制。权限可以定义用户可以查看、编辑或执行哪些资源。</p>
+<h3 id="溢出-1">溢出</h3>
+<p>溢出是一种常见的编程错误，其中数据超过其预定的存储空间，导致数据覆盖程序的其他部分。这可以被黑客利用来执行任意代码。</p>
+<h3 id="端口-1">端口</h3>
+<p>端口是计算机上的一个逻辑通道，用于区分不同的网络服务。每个端口都关联一个特定的服务或网络进程。</p>
+<h3 id="ip地址">IP地址</h3>
+<p>IP地址是分配给网络中每个设备的唯一标识符，由四组数字组成，每组数字范围为0-255，例如192.168.1.1。它用于设备的识别和网络寻址。</p>
+<h3 id="arp地址解析协议">ARP（地址解析协议）</h3>
+<p>ARP用于将网络层的IP地址解析为链路层的物理地址（如以太网MAC地址）。它是IP网络中不可或缺的一部分，用于网络通信的正常进行。</p>
+<h3 id="rarp反向地址解析协议">RARP（反向地址解析协议）</h3>
+<p>RARP是ARP的逆过程，用于将物理地址映射回网络地址。这在一些网络设备启动时无法知道自身IP地址的情况下特别有用。</p>
+<h3 id="udp用户数据报协议">UDP（用户数据报协议）</h3>
+<p>UDP是一种无连接的网络传输协议，与TCP相比，它不保证数据的可靠传输。因其低延迟特性，UDP常用于要求实时性的应用如视频流和在线游戏。</p>
+<h3 id="ftp-文件传输协议">FTP (文件传输协议)</h3>
+<p>文件传输协议（FTP）是一种网络协议，用于在计算机网络上在客户端和服务器之间传输文件。它允许用户执行文件增、删、改、查等操作。</p>
+<h3 id="smtp-简单邮件传输协议">SMTP (简单邮件传输协议)</h3>
+<p>简单邮件传输协议（SMTP）是用于电子邮件传输的一个协议，它规定了邮件服务器之间如何互相发送和接收邮件。</p>
+<h3 id="telnet-终端协议">TELNET (终端协议)</h3>
+<p>TELNET是一种允许用户通过虚拟终端的方式远程访问另一台主机的协议。用户可以执行命令并操作远程主机，就像直接在终端前操作一样。</p>
+<h3 id="http-超文本传输协议">HTTP (超文本传输协议)</h3>
+<p>超文本传输协议（HTTP）是用于传输网页的协议，它定义了客户端和服务器之间的请求和响应格式，是互联网上使用最广的协议之一。</p>
+<h3 id="tftp-简单文件传输协议">TFTP (简单文件传输协议)</h3>
+<p>简单文件传输协议（TFTP）是一个在局域网中使用的非常简单的文件传输协议，相比FTP，它不提供安全性和广泛的功能，主要用于简单场景。</p>
+<h3 id="shell-1">Shell</h3>
+<p>Shell是操作系统的命令解释器，提供了用户与操作系统交互的界面。用户可以通过Shell输入命令，操作系统执行后返回结果。</p>
+<h3 id="root">Root</h3>
+<p>在Unix和类Unix系统中，Root是最高权限的用户账户，具有系统上的完全控制权。</p>
+<h3 id="admin">Admin</h3>
+<p>在Windows NT/2000/XP等系统中，Admin（管理员）是具有最高系统权限的用户账户。</p>
+<h3 id="rootshell">Rootshell</h3>
+<p>Rootshell通常指通过利用安全漏洞获得的具有root权限的命令行访问权限。</p>
+<h3 id="exploit">Exploit</h3>
+<p>Exploit是一种利用软件中的安全漏洞，从而执行恶意行为的软件或代码。Exploits经常用于非法获取计算机系统的控制权。</p>
+<h3 id="shellcode">Shellcode</h3>
+<p>Shellcode是一种小段的代码，用于利用软件漏洞后在受影响的计算机系统上执行任意命令。</p>
+<h3 id="acl-访问控制列表">ACL (访问控制列表)</h3>
+<p>访问控制列表（ACL）是一种用于定义哪些用户或系统进程被允许或拒绝对某资源进行操作的技术。</p>
+<h3 id="arp-地址解析协议">ARP (地址解析协议)</h3>
+<p>地址解析协议（ARP）是一种用于将网络层的地址（如IP地址）解析为链路层地址（如MAC地址）的协议。</p>
+<h3 id="administrator-account">Administrator account</h3>
+<p>Administrator account是在计算机系统中具有管理权限的账户，可以执行所有管理任务，如安装软件、修改系统设置等。</p>
+<h3 id="arpanet">ARPANET</h3>
+<p>ARPANET（Advanced Research Projects Agency Network）是互联网的前身，由美国防高级研究计划署（ARPA）发起，是第一个实现分组交换网络技术的网络。</p>
+<h3 id="access-token">Access Token</h3>
+<p>访问令牌（Access Token）是在计算机安全和通信领域中用于在安全会话中传递认证信息的对象。它可以用来证明持有者的身份和访问权限。</p>
+<h3 id="adaptive-speed-leveling">Adaptive Speed Leveling</h3>
+<p>自适应速度等级调整是一种网络技术，用于根据网络流量和负载自动调整数据传输速率。</p>
+<h3 id="algorithm">Algorithm</h3>
+<p>算法是一个明确的规则或指令集合，用于解决问题或执行计算，常用于软件开发和数据处理中。</p>
+<h3 id="alias">Alias</h3>
+<p>别名是指用于替代名称的术语，常用在计算机编程和网络配置中，允许使用更易记的名称来引用资源。</p>
+<h3 id="anlpasswd">Anlpasswd</h3>
+<p>Anlpasswd（ANother Login PASSWD）是一种用于认证检查的工具，与传统的passwd工具类似，常用于UNIX和类UNIX系统中。</p>
+<h3 id="applications">Applications</h3>
+<p>应用程序是指用于执行特定任务的软件。异步传递模式通常涉及到计算机网络和电信领域，指的是数据通信的一种方式。</p>
+<h3 id="account-lockout">Account Lockout</h3>
+<p>帐号封锁是一种安全措施，用于在多次输入错误密码后自动锁定用户账户，以防止未授权访问。</p>
+<h3 id="account-policies">Account Policies</h3>
+<p>记帐策略是指用于管理用户帐户的安全策略，包括密码复杂性要求、账户锁定政策等。</p>
+<h3 id="accounts">Accounts</h3>
+<p>帐号是指用于识别和验证个人或系统在计算机或网络上的身份的凭证。</p>
+<h3 id="adapter">Adapter</h3>
+<p>适配器在计算机硬件中通常指连接不同技术的设备，如网络适配器允许计算机连接到网络，声音适配器允许处理声音等。</p>
+<h3 id="上传漏洞">上传漏洞</h3>
+<p>上传漏洞是一种常见的网络安全漏洞，允许攻击者通过上传恶意文件（如WebShell）到服务器来获取远程执行代码的能力。例如，如果网站的上传功能未妥善验证文件类型和内容，攻击者可能会利用这一点上传并执行恶意脚本。</p>
+<h3 id="webshell-1">WebShell</h3>
+<p>WebShell是一种服务器端脚本，它允许攻击者通过Web浏览器远程管理服务器。尽管WebShell本身不具备高级权限，但攻击者经常使用它来进一步渗透网络或破坏网站内容。</p>
+<h3 id="暴库">暴库</h3>
+<p>暴库是一种网络攻击，攻击者通过各种技巧尝试获取数据库文件，从而访问网站的后台管理系统。通过暴库，攻击者可以窃取敏感信息，包括用户账户数据和密码。</p>
+<h3 id="暴库方法">暴库方法</h3>
+<p>暴库方法涉及修改URL或使用默认的数据库文件路径来尝试访问或下载数据库文件。例如，通过替换URL中的某些字符，攻击者可以尝试直接访问数据库路径。</p>
+<h3 id="注入漏洞">注入漏洞</h3>
+<p>注入漏洞，特别是SQL注入，是由于应用程序未能正确过滤用户输入而产生的。攻击者通过在输入中嵌入恶意SQL代码，可以读取或修改后端数据库中的数据。</p>
+<h3 id="旁注">旁注</h3>
+<p>旁注涉及到当目标网站本身很安全时，攻击者转而攻击与目标网站处于同一服务器上的其他较弱安全的网站。通过这些较弱的网站，攻击者可能获得整个服务器的控制权。</p>
+<h3 id="cookie诈骗">COOKIE诈骗</h3>
+<p>COOKIE诈骗是一种利用Web cookie执行的攻击，攻击者通过替换或修改cookie中的数据（如会话令牌），试图欺骗服务器，使之认为攻击者具有合法用户的权限。</p>
+<h3 id="防火墙系统">防火墙系统</h3>
+<p>防火墙系统是一种安全设备，用于监控和控制进出网络的数据流。它们可以是软件或硬件，用于阻止未授权的网络访问并监控传输的数据。</p>
+<h3 id="时间戳">时间戳</h3>
+<p>时间戳是用于记录文件或数据在特定时间的状态的标记。在网络安全中，数字时间戳用于确保数据在指定时间内的完整性和不可变性。</p>
+<h3 id="mysql数据库">MySQL数据库</h3>
+<p>MySQL是一种流行的开源关系型数据库管理系统，以其高性能、可靠性和易用性闻名。它广泛用于Web应用程序，并且与PHP和其他编程语言配合得非常好。</p>
+<h3 id="md5验证">MD5验证</h3>
+<p>MD5是一种广泛使用的哈希函数，它产生一个128位的哈希值，用于确保数据完整性。MD5常用于验证数据的一致性，检测数据是否在传输过程中被篡改。</p>
+<h3 id="icmp协议">ICMP协议</h3>
+<p>互联网控制消息协议（ICMP）用于传递控制消息，例如报告路由器通信错误或网络连接问题。它是网络诊断和IP操作不可或缺的组成部分，尤其是在使用Ping和Traceroute工具时。</p>
+<h3 id="wap攻击">WAP攻击</h3>
+<p>WAP攻击针对无线应用协议（WAP）服务，该服务使移动设备可以访问互联网。由于安全机制的薄弱，WAP服务可能容易受到攻击，影响移动设备的安全性和稳定性。</p></section><footer class="mt-12 pt-8 border-t border-gray-200 dark:border-gray-700"><div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl text-sm text-gray-700 dark:text-gray-300 space-y-2 relative overflow-hidden transition-colors duration-300"><svg class="absolute -top-11 -right-8 w-40 h-40 opacity-10 pointer-events-none text-gray-600 dark:text-gray-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512" aria-hidden="true"><path fill="currentColor" d="M245.8 214.9l-33.2 17.3c-9.4-19.6-25.2-20-27.4-20-22.2 0-33.3 14.6-33.3 43.9 0 23.5 9.2 43.8 33.3 43.8 14.4 0 24.6-7 30.5-21.3l30.6 15.5a73.2 73.2 0 01-65.1 39c-22.6 0-74-10.3-74-77 0-58.7 43-77 72.6-77 30.8-.1 52.7 11.9 66 35.8zm143 0l-32.7 17.3c-9.5-19.8-25.7-20-27.9-20-22.1 0-33.2 14.6-33.2 43.9 0 23.5 9.2 43.8 33.2 43.8 14.5 0 24.7-7 30.5-21.3l31 15.5c-2 3.8-21.3 39-65 39-22.7 0-74-9.9-74-77 0-58.7 43-77 72.6-77C354 179 376 191 389 214.8zM247.7 8C104.7 8 0 123 0 256c0 138.4 113.6 248 247.6 248C377.5 504 496 403 496 256 496 118 389.4 8 247.6 8zm.8 450.8c-112.5 0-203.7-93-203.7-202.8 0-105.5 85.5-203.3 203.8-203.3A201.7 201.7 0 01451.3 256c0 121.7-99.7 202.9-202.9 202.9z"></path></svg><div class="relative z-10 space-y-2"><div><strong>本文作者：</strong><span>iami233</span></div><div><strong>本文链接：</strong><a href="https://5ime.cn/21.html" target="_blank" rel="noopener" class="text-accent dark:text-accent-soft hover:opacity-80 break-all transition-colors duration-300">https://5ime.cn/21.html</a></div><div><strong>版权声明：</strong><span>本文采用 </span><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/cn/" target="_blank" rel="noopener noreferrer" class="text-accent dark:text-accent-soft hover:opacity-80 transition-colors duration-300">CC BY-NC-SA 4.0 CN</a><span> 协议进行许可</span></div></div></div></footer><div class="mt-12"><div id="waline" class="transition-colors duration-300" data-server-url="https://comment.5ime.cn"></div><script type="module" src="/_astro/Comment.astro_astro_type_script_index_0_lang.BJdcbWE0.js"></script></div></div><div id="custom-lightbox" class="lightbox" style="display: none;" data-astro-cid-qm5jprbk><div id="lightbox-images" data-astro-cid-qm5jprbk></div><div class="toolbar" data-astro-cid-qm5jprbk><div class="counter" data-astro-cid-qm5jprbk><span data-astro-cid-qm5jprbk><b id="current" data-astro-cid-qm5jprbk>1</b>/<span id="total" data-astro-cid-qm5jprbk>0</span></span></div><div class="nav" data-astro-cid-qm5jprbk><div class="btn" id="prev" data-astro-cid-qm5jprbk><svg width="20" height="20" viewBox="0 0 48 48" fill="none" data-astro-cid-qm5jprbk><path d="M31 36L19 24L31 12" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-qm5jprbk></path></svg></div><div class="btn" id="next" data-astro-cid-qm5jprbk><svg width="20" height="20" viewBox="0 0 48 48" fill="none" data-astro-cid-qm5jprbk><path d="M19 12L31 24L19 36" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-qm5jprbk></path></svg></div></div><div class="btn" id="close" data-astro-cid-qm5jprbk><svg width="16" height="16" viewBox="0 0 48 48" fill="none" data-astro-cid-qm5jprbk><path d="M8 8L40 40M8 40L40 8" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-qm5jprbk></path></svg></div></div></div><script type="module">var o=class{index=0;images=[];elements;constructor(){this.elements={lightbox:document.getElementById("custom-lightbox"),container:document.getElementById("lightbox-images"),prev:document.getElementById("prev"),next:document.getElementById("next"),close:document.getElementById("close"),current:document.getElementById("current"),total:document.getElementById("total")},this.init()}init(){this.elements.lightbox.parentElement!==document.body&&document.body.appendChild(this.elements.lightbox),this.elements.prev.onclick=()=>this.navigate(-1),this.elements.next.onclick=()=>this.navigate(1),this.elements.close.onclick=()=>this.close(),this.elements.lightbox.onclick=e=>{e.target===this.elements.lightbox&&this.close()},document.onkeydown=e=>{this.elements.lightbox.style.display==="flex"&&(e.key==="ArrowLeft"?this.navigate(-1):e.key==="ArrowRight"?this.navigate(1):e.key==="Escape"&&this.close())}}open(e,t=0){this.images=e,this.index=t,this.render(),this.elements.lightbox.style.display="flex",this.elements.lightbox.classList.remove("exit"),document.body.style.overflow="hidden"}navigate(e){const t=this.index+e;t>=0&&t<this.images.length&&(this.index=t,this.render())}render(){const{src:e,alt:t}=this.images[this.index],i=new Image;i.onload=()=>{this.elements.container.innerHTML=`<img src="${e}" alt="${t}">`;const n=this.elements.container.querySelector("img");if(window.innerWidth>768){const s=window.innerWidth*.8,l=window.innerHeight*.75;(i.naturalWidth>s||i.naturalHeight>l)&&(n.style.maxWidth=`${s}px`,n.style.maxHeight=`${l}px`)}requestAnimationFrame(()=>n.classList.add("show"))},i.src=e,this.elements.current.textContent=(this.index+1).toString(),this.elements.total.textContent=this.images.length.toString(),this.elements.prev.style.opacity=this.index===0?"0.3":"1",this.elements.next.style.opacity=this.index===this.images.length-1?"0.3":"1"}close(){this.elements.lightbox.classList.add("exit"),document.body.style.overflow="",setTimeout(()=>this.elements.lightbox.style.display="none",300)}};window.customLightbox=new o;</script></article></main><footer class="py-8 px-4 pb-12 text-center text-gray-700 dark:text-gray-400" role="contentinfo" aria-label="网站页脚"><p>&copy; 2026 iami233. All rights reserved.</p></footer><!-- Google Analytics --><script async src="https://www.googletagmanager.com/gtag/js?id=G-8Z68BHM5GN"></script><script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-8Z68BHM5GN');
+</script></body></html><script type="module">function a(){const e=document.getElementById("article");if(e&&window.customLightbox){const c=e.getElementsByTagName("img"),o=[];Array.from(c).forEach((t,n)=>{t.alt||(t.alt=`文章配图 ${n+1}`),o.push({src:t.src,alt:t.alt}),t.style.cursor="pointer",t.addEventListener("click",()=>{window.customLightbox.open(o,n)})})}}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",a,{once:!0}):a();</script><script type="module">document.addEventListener("DOMContentLoaded",()=>{const e=document.querySelectorAll("[data-live-photo]");if(!e.length)return;e.forEach(t=>{t.setAttribute("data-live-photo-initialized","true")});const o=document.createElement("script");o.src="https://cdn.apple-livephotoskit.com/lpk/1/livephotoskit.js",o.async=!0,o.crossOrigin="anonymous",o.onload=()=>{try{const{LivePhotosKit:t}=window,r=t?.Player;if(typeof r!="function"){console.warn("LivePhotosKit Player 不可用，已保留静态图片");return}e.forEach(n=>{try{new r(n)}catch(i){console.warn("LivePhotosKit 单个实例初始化失败，已保留静态图片:",i)}})}catch(t){console.error("LivePhotosKit 初始化失败:",t)}},o.onerror=()=>{console.warn("LivePhotosKit 脚本加载失败，已保留静态图片")},document.head.appendChild(o)});</script><script type="module" src="/_astro/APlayerInit.astro_astro_type_script_index_0_lang.BlZgYz41.js"></script>
